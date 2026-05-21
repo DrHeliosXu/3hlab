@@ -1,0 +1,2625 @@
+[
+  {
+    "id": "pub-001",
+    "date": "2025-12-01",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "政策研究工作论文",
+      "en": "Policy Working Paper"
+    },
+    "policy": {
+      "zh": "氢能；清洁能源转型；政策支持；投资机遇",
+      "en": "Hydrogen; Clean Energy Transition; Policy Support; Investment Opportunities"
+    },
+    "category": {
+      "zh": "政策研究",
+      "en": "Policy Research"
+    },
+    "title": {
+      "zh": "氢能在清洁能源转型中的角色：政策支持与投资机遇",
+      "en": "The Role of Hydrogen in the Clean Energy Transition: Policy Support and Investment Opportunities"
+    },
+    "venue": {
+      "zh": "3H Lab Policy Working Paper Series",
+      "en": "3H Lab Policy Working Paper Series"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓",
+      "en": "Hong Xu"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-002",
+    "date": "2025-11-15",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "政策研究工作论文",
+      "en": "Policy Working Paper"
+    },
+    "policy": {
+      "zh": "关键矿物；清洁能源转型；资源安全；中国产业策略",
+      "en": "Critical Minerals; Clean Energy Transition; Resource Security; China Strategy"
+    },
+    "category": {
+      "zh": "政策研究",
+      "en": "Policy Research"
+    },
+    "title": {
+      "zh": "关键矿物在清洁能源转型中的挑战与中国的应对策略",
+      "en": "Critical Minerals in the Clean Energy Transition and China's Strategic Response"
+    },
+    "venue": {
+      "zh": "3H Lab Policy Working Paper Series",
+      "en": "3H Lab Policy Working Paper Series"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓",
+      "en": "Hong Xu"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-003",
+    "date": "2024-12-01",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术期刊论文",
+      "en": "Journal Article"
+    },
+    "policy": {
+      "zh": "燃料电池；同步辐射；X-ray CT；气体扩散层；液水动力学",
+      "en": "Fuel Cell; Synchrotron; X-ray CT; Gas Diffusion Layer; Water Dynamics"
+    },
+    "category": {
+      "zh": "学术期刊论文",
+      "en": "Journal Articles"
+    },
+    "title": {
+      "zh": "Operando X-ray computed tomography imaging of water dynamics in a gas diffusion layer",
+      "en": "Operando X-ray computed tomography imaging of water dynamics in a gas diffusion layer"
+    },
+    "venue": {
+      "zh": "",
+      "en": ""
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-004",
+    "date": "2024-11-01",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术期刊论文",
+      "en": "Journal Article"
+    },
+    "policy": {
+      "zh": "燃料电池；同步辐射；Radiography；扩散层；流道形貌",
+      "en": "Fuel Cell; Synchrotron; Radiography; Gas Diffusion Layer; Channel Morphology"
+    },
+    "category": {
+      "zh": "学术期刊论文",
+      "en": "Journal Articles"
+    },
+    "title": {
+      "zh": "In Operando Synchrotron Radiography Study of Liquid Water in Gas Diffusion Layer under Different Land/Channel Surface Morphologies",
+      "en": "In Operando Synchrotron Radiography Study of Liquid Water in Gas Diffusion Layer under Different Land/Channel Surface Morphologies"
+    },
+    "venue": {
+      "zh": "",
+      "en": ""
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-005",
+    "date": "2024-10-01",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术期刊论文",
+      "en": "Journal Article"
+    },
+    "policy": {
+      "zh": "PEMFC；同步辐射 CT；液水演化；原位成像",
+      "en": "PEMFC; Synchrotron CT; Water Evolution; Operando Imaging"
+    },
+    "category": {
+      "zh": "学术期刊论文",
+      "en": "Journal Articles"
+    },
+    "title": {
+      "zh": "In Operando Synchrotron Computed Tomography Imaging of the Water Evolution Behavior in a Polymer Electrolyte Membrane Fuel Cell",
+      "en": "In Operando Synchrotron Computed Tomography Imaging of the Water Evolution Behavior in a Polymer Electrolyte Membrane Fuel Cell"
+    },
+    "venue": {
+      "zh": "",
+      "en": ""
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-006",
+    "date": "2024-09-01",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术期刊论文",
+      "en": "Journal Article"
+    },
+    "policy": {
+      "zh": "低温启动；断层成像；PEMFC；液水积聚",
+      "en": "Cold Start; Tomography; PEMFC; Water Buildup"
+    },
+    "category": {
+      "zh": "学术期刊论文",
+      "en": "Journal Articles"
+    },
+    "title": {
+      "zh": "Tomography-based analysis of liquid water buildup in a polymer electrolyte membrane fuel cell under low-temperature startup",
+      "en": "Tomography-based analysis of liquid water buildup in a polymer electrolyte membrane fuel cell under low-temperature startup"
+    },
+    "venue": {
+      "zh": "",
+      "en": ""
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-007",
+    "date": "2024-08-01",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术期刊论文",
+      "en": "Journal Article"
+    },
+    "policy": {
+      "zh": "催化层；同步辐射；液水可视化；PEMFC",
+      "en": "Catalyst Layer; Synchrotron; Water Visualization; PEMFC"
+    },
+    "category": {
+      "zh": "学术期刊论文",
+      "en": "Journal Articles"
+    },
+    "title": {
+      "zh": "Synchrotron radiography visualization of dynamic water evolution behavior in the cathode catalyst layer of a polymer electrolyte membrane fuel cell",
+      "en": "Synchrotron radiography visualization of dynamic water evolution behavior in the cathode catalyst layer of a polymer electrolyte membrane fuel cell"
+    },
+    "venue": {
+      "zh": "",
+      "en": ""
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-008",
+    "date": "2024-07-01",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术期刊论文",
+      "en": "Journal Article"
+    },
+    "policy": {
+      "zh": "锂离子电池；SEI；石墨负极；离子扩散",
+      "en": "Lithium-ion Battery; SEI; Graphite Anode; Ion Diffusion"
+    },
+    "category": {
+      "zh": "学术期刊论文",
+      "en": "Journal Articles"
+    },
+    "title": {
+      "zh": "Critical role of ultrafine cracks in the solid electrolyte interphase on the lithium-ion diffusion in the graphite anodes",
+      "en": "Critical role of ultrafine cracks in the solid electrolyte interphase on the lithium-ion diffusion in the graphite anodes"
+    },
+    "venue": {
+      "zh": "",
+      "en": ""
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-009",
+    "date": "2024-06-01",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术期刊论文",
+      "en": "Journal Article"
+    },
+    "policy": {
+      "zh": "低温启动；液滴动力学；疏水扩散层；燃料电池",
+      "en": "Cold Start; Droplet Dynamics; Hydrophobic GDL; Fuel Cell"
+    },
+    "category": {
+      "zh": "学术期刊论文",
+      "en": "Journal Articles"
+    },
+    "title": {
+      "zh": "Operando visualization of water droplet dynamics on hydrophobic gas diffusion layers during low-temperature proton exchange membrane fuel cell startup",
+      "en": "Operando visualization of water droplet dynamics on hydrophobic gas diffusion layers during low-temperature proton exchange membrane fuel cell startup"
+    },
+    "venue": {
+      "zh": "",
+      "en": ""
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-010",
+    "date": "2024-05-01",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术期刊论文",
+      "en": "Journal Article"
+    },
+    "policy": {
+      "zh": "Pt-Ni 纳米颗粒；表面偏析；电催化；结构表征",
+      "en": "Pt-Ni Nanoparticles; Surface Segregation; Electrocatalysis; Structural Characterization"
+    },
+    "category": {
+      "zh": "学术期刊论文",
+      "en": "Journal Articles"
+    },
+    "title": {
+      "zh": "Structure and surface segregation of Pt–Ni octahedra nanoparticles under electrochemical control",
+      "en": "Structure and surface segregation of Pt–Ni octahedra nanoparticles under electrochemical control"
+    },
+    "venue": {
+      "zh": "",
+      "en": ""
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-011",
+    "date": "2024-04-01",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术期刊论文",
+      "en": "Journal Article"
+    },
+    "policy": {
+      "zh": "迁移学习；U-Net；电阻抗成像；异常检测",
+      "en": "Transfer Learning; U-Net; Electrical Impedance Tomography; Anomaly Detection"
+    },
+    "category": {
+      "zh": "学术期刊论文",
+      "en": "Journal Articles"
+    },
+    "title": {
+      "zh": "A novel transfer learning approach upon U-Net architecture for fast and accurate abnormality detection in electrical impedance tomography",
+      "en": "A novel transfer learning approach upon U-Net architecture for fast and accurate abnormality detection in electrical impedance tomography"
+    },
+    "venue": {
+      "zh": "",
+      "en": ""
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-012",
+    "date": "2024-03-01",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术期刊论文",
+      "en": "Journal Article"
+    },
+    "policy": {
+      "zh": "AGV；物流预测；生产系统；智能调度",
+      "en": "AGV; Logistics Prediction; Production System; Intelligent Scheduling"
+    },
+    "category": {
+      "zh": "学术期刊论文",
+      "en": "Journal Articles"
+    },
+    "title": {
+      "zh": "Predicting material flow and parking of automated guided vehicles in production among customers",
+      "en": "Predicting material flow and parking of automated guided vehicles in production among customers"
+    },
+    "venue": {
+      "zh": "",
+      "en": ""
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-013",
+    "date": "2024-02-01",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术期刊论文",
+      "en": "Journal Article"
+    },
+    "policy": {
+      "zh": "深度学习；激光雷达；视觉定位；重定位",
+      "en": "Deep Learning; LiDAR; Visual Localization; Relocalization"
+    },
+    "category": {
+      "zh": "学术期刊论文",
+      "en": "Journal Articles"
+    },
+    "title": {
+      "zh": "Flexible non-iterative vision-based deep-learning for lidar odometry and camera relocalization",
+      "en": "Flexible non-iterative vision-based deep-learning for lidar odometry and camera relocalization"
+    },
+    "venue": {
+      "zh": "",
+      "en": ""
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-014",
+    "date": "2024-01-01",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术期刊论文",
+      "en": "Journal Article"
+    },
+    "policy": {
+      "zh": "GAN；场景图；图像生成；上下文智能",
+      "en": "GAN; Scene Graph; Image Generation; Contextual Intelligence"
+    },
+    "category": {
+      "zh": "学术期刊论文",
+      "en": "Journal Articles"
+    },
+    "title": {
+      "zh": "Enhance image generation with contextual intelligence by the combination of scene graph and image in GAN",
+      "en": "Enhance image generation with contextual intelligence by the combination of scene graph and image in GAN"
+    },
+    "venue": {
+      "zh": "",
+      "en": ""
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-015",
+    "date": "2023-12-01",
+    "displayDate": {
+      "zh": "2023",
+      "en": "2023"
+    },
+    "type": {
+      "zh": "学术期刊论文",
+      "en": "Journal Article"
+    },
+    "policy": {
+      "zh": "智能交通；域适应；Cycle GAN；场景理解",
+      "en": "Intelligent Transport; Domain Adaptation; Cycle GAN; Scene Understanding"
+    },
+    "category": {
+      "zh": "学术期刊论文",
+      "en": "Journal Articles"
+    },
+    "title": {
+      "zh": "Crossdomain scenes understanding in intelligent transport systems by visual domain adaptation with task oriented cycle GAN",
+      "en": "Crossdomain scenes understanding in intelligent transport systems by visual domain adaptation with task oriented cycle GAN"
+    },
+    "venue": {
+      "zh": "",
+      "en": ""
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-016",
+    "date": "2023-11-01",
+    "displayDate": {
+      "zh": "2023",
+      "en": "2023"
+    },
+    "type": {
+      "zh": "学术期刊论文",
+      "en": "Journal Article"
+    },
+    "policy": {
+      "zh": "生物柴油；CaO 催化剂；鸡蛋壳循环利用；动力学模型",
+      "en": "Biodiesel; CaO Catalyst; Eggshell Recycling; Kinetic Modelling"
+    },
+    "category": {
+      "zh": "学术期刊论文",
+      "en": "Journal Articles"
+    },
+    "title": {
+      "zh": "Biodiesel production with CaO derived from the pyrolysis of waste chicken eggshells and kinetic modelling",
+      "en": "Biodiesel production with CaO derived from the pyrolysis of waste chicken eggshells and kinetic modelling"
+    },
+    "venue": {
+      "zh": "",
+      "en": ""
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-017",
+    "date": "2023-10-01",
+    "displayDate": {
+      "zh": "2023",
+      "en": "2023"
+    },
+    "type": {
+      "zh": "学术期刊论文",
+      "en": "Journal Article"
+    },
+    "policy": {
+      "zh": "氨分解；铁基催化剂；钌基催化剂；制氢",
+      "en": "Ammonia Decomposition; Iron Catalyst; Ruthenium Catalyst; Hydrogen Production"
+    },
+    "category": {
+      "zh": "学术期刊论文",
+      "en": "Journal Articles"
+    },
+    "title": {
+      "zh": "Experimental investigation on ammonia decomposition over iron- and ruthenium-based catalysts",
+      "en": "Experimental investigation on ammonia decomposition over iron- and ruthenium-based catalysts"
+    },
+    "venue": {
+      "zh": "",
+      "en": ""
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-018",
+    "date": "2023-09-01",
+    "displayDate": {
+      "zh": "2023",
+      "en": "2023"
+    },
+    "type": {
+      "zh": "学术期刊论文",
+      "en": "Journal Article"
+    },
+    "policy": {
+      "zh": "氨分解；CFD；热场；浓度场",
+      "en": "Ammonia Decomposition; CFD; Thermal Field; Concentration Field"
+    },
+    "category": {
+      "zh": "学术期刊论文",
+      "en": "Journal Articles"
+    },
+    "title": {
+      "zh": "Experimental and CFD investigation of thermal and concentration fields in ammonia decomposition process",
+      "en": "Experimental and CFD investigation of thermal and concentration fields in ammonia decomposition process"
+    },
+    "venue": {
+      "zh": "",
+      "en": ""
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-019",
+    "date": "2023-08-01",
+    "displayDate": {
+      "zh": "已授权",
+      "en": "Granted"
+    },
+    "type": {
+      "zh": "专利",
+      "en": "Patent"
+    },
+    "policy": {
+      "zh": "液流电池；储液罐；储能系统；中国专利",
+      "en": "Flow Battery; Electrolyte Tank; Energy Storage; China Patent"
+    },
+    "category": {
+      "zh": "知识产权",
+      "en": "Intellectual Property"
+    },
+    "title": {
+      "zh": "一种液流电池储液罐及液流电池",
+      "en": "A Flow-Battery Electrolyte Tank and Flow Battery System"
+    },
+    "venue": {
+      "zh": "中国国家知识产权局",
+      "en": "China National Intellectual Property Administration"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作发明团队",
+      "en": "Hong Xu; Co-inventor Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-020",
+    "date": "2023-07-15",
+    "displayDate": {
+      "zh": "已授权",
+      "en": "Granted"
+    },
+    "type": {
+      "zh": "专利",
+      "en": "Patent"
+    },
+    "policy": {
+      "zh": "离子交换膜；制备方法；电化学材料；中国专利",
+      "en": "Ion-exchange Membrane; Preparation Method; Electrochemical Materials; China Patent"
+    },
+    "category": {
+      "zh": "知识产权",
+      "en": "Intellectual Property"
+    },
+    "title": {
+      "zh": "一种离子交换膜及其制备方法和应用",
+      "en": "An Ion-Exchange Membrane, Its Preparation Method, and Applications"
+    },
+    "venue": {
+      "zh": "中国国家知识产权局",
+      "en": "China National Intellectual Property Administration"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作发明团队",
+      "en": "Hong Xu; Co-inventor Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-021",
+    "date": "2023-07-01",
+    "displayDate": {
+      "zh": "已授权",
+      "en": "Granted"
+    },
+    "type": {
+      "zh": "专利",
+      "en": "Patent"
+    },
+    "policy": {
+      "zh": "功能聚合物；二酰肼；材料制备；中国专利",
+      "en": "Functional Polymer; Diacylhydrazide; Material Synthesis; China Patent"
+    },
+    "category": {
+      "zh": "知识产权",
+      "en": "Intellectual Property"
+    },
+    "title": {
+      "zh": "一种含二酰肼基团聚合物及其制备方法和应用",
+      "en": "A Polymer Containing Diacylhydrazide Groups, Its Preparation Method, and Applications"
+    },
+    "venue": {
+      "zh": "中国国家知识产权局",
+      "en": "China National Intellectual Property Administration"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作发明团队",
+      "en": "Hong Xu; Co-inventor Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-022",
+    "date": "2025-06-01",
+    "displayDate": {
+      "zh": "审查中",
+      "en": "Under Review"
+    },
+    "type": {
+      "zh": "专利",
+      "en": "Patent Application"
+    },
+    "policy": {
+      "zh": "欧洲专利；氢能成像；能源材料；知识产权",
+      "en": "European Patent; Hydrogen Imaging; Energy Materials; Intellectual Property"
+    },
+    "category": {
+      "zh": "知识产权",
+      "en": "Intellectual Property"
+    },
+    "title": {
+      "zh": "欧洲专利申请 I：氢能成像与能源材料相关技术",
+      "en": "European Patent Application I: Hydrogen Imaging and Energy Materials"
+    },
+    "venue": {
+      "zh": "European Patent Office",
+      "en": "European Patent Office"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作发明团队",
+      "en": "Hong Xu; Co-inventor Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-023",
+    "date": "2025-05-15",
+    "displayDate": {
+      "zh": "审查中",
+      "en": "Under Review"
+    },
+    "type": {
+      "zh": "专利",
+      "en": "Patent Application"
+    },
+    "policy": {
+      "zh": "欧洲专利；能源系统；工艺转化；知识产权",
+      "en": "European Patent; Energy Systems; Translation Process; Intellectual Property"
+    },
+    "category": {
+      "zh": "知识产权",
+      "en": "Intellectual Property"
+    },
+    "title": {
+      "zh": "欧洲专利申请 II：先进能源系统结构与转化工艺",
+      "en": "European Patent Application II: Advanced Energy Systems and Translation Process"
+    },
+    "venue": {
+      "zh": "European Patent Office",
+      "en": "European Patent Office"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作发明团队",
+      "en": "Hong Xu; Co-inventor Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-024",
+    "date": "2025-04-01",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "技术报告",
+      "en": "Technical Report"
+    },
+    "policy": {
+      "zh": "燃料电池；技术综述；能源系统；产业图谱",
+      "en": "Fuel Cells; Technology Overview; Energy Systems; Industry Map"
+    },
+    "category": {
+      "zh": "技术报告",
+      "en": "Technical Reports"
+    },
+    "title": {
+      "zh": "Technology Overview of Fuel Cells",
+      "en": "Technology Overview of Fuel Cells"
+    },
+    "venue": {
+      "zh": "Technical Overview Series",
+      "en": "Technical Overview Series"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓",
+      "en": "Hong Xu"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-025",
+    "date": "2025-03-15",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "技术报告",
+      "en": "Technical Report"
+    },
+    "policy": {
+      "zh": "绿氢；水利基础设施；政策可行性；基础设施耦合",
+      "en": "Green Hydrogen; Water Infrastructure; Policy Feasibility; Infrastructure Coupling"
+    },
+    "category": {
+      "zh": "技术报告",
+      "en": "Technical Reports"
+    },
+    "title": {
+      "zh": "Policy Feasibility Study on Green Hydrogen as a Water Conservancy Infrastructure Carrier",
+      "en": "Policy Feasibility Study on Green Hydrogen as a Water Conservancy Infrastructure Carrier"
+    },
+    "venue": {
+      "zh": "Policy Feasibility Report Series",
+      "en": "Policy Feasibility Report Series"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓",
+      "en": "Hong Xu"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-026",
+    "date": "2025-03-01",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "技术报告",
+      "en": "Technical Report"
+    },
+    "policy": {
+      "zh": "氢能航空；未来交通；技术路线；全球趋势",
+      "en": "Hydrogen Aviation; Future Mobility; Technology Pathways; Global Trends"
+    },
+    "category": {
+      "zh": "技术报告",
+      "en": "Technical Reports"
+    },
+    "title": {
+      "zh": "INSIGHTS OF THE GLOBAL HYDROGEN AVIATION",
+      "en": "INSIGHTS OF THE GLOBAL HYDROGEN AVIATION"
+    },
+    "venue": {
+      "zh": "Global Hydrogen Aviation Briefing",
+      "en": "Global Hydrogen Aviation Briefing"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓",
+      "en": "Hong Xu"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-027",
+    "date": "2025-02-15",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "行业研究",
+      "en": "Industry Research"
+    },
+    "policy": {
+      "zh": "中国氢能产业；产业现状；未来展望；宏观研究",
+      "en": "China Hydrogen Industry; Current Status; Outlook; Macro Research"
+    },
+    "category": {
+      "zh": "行业研究与报告",
+      "en": "Industry Research & Reports"
+    },
+    "title": {
+      "zh": "中国氢能产业发展现状与未来展望",
+      "en": "Current Development and Future Outlook of China's Hydrogen Industry"
+    },
+    "venue": {
+      "zh": "Industry Research Note",
+      "en": "Industry Research Note"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓",
+      "en": "Hong Xu"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-028",
+    "date": "2025-02-01",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "行业研究",
+      "en": "Industry Research"
+    },
+    "policy": {
+      "zh": "氢能源；碳中和；能源系统；产业宏观",
+      "en": "Hydrogen Energy; Carbon Neutrality; Energy Systems; Macro Industry"
+    },
+    "category": {
+      "zh": "行业研究与报告",
+      "en": "Industry Research & Reports"
+    },
+    "title": {
+      "zh": "氢能源：能源金字塔顶端的明珠，碳中和难题最优解",
+      "en": "Hydrogen Energy: A Crown Jewel at the Top of the Energy Pyramid"
+    },
+    "venue": {
+      "zh": "Industry Research Note",
+      "en": "Industry Research Note"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓",
+      "en": "Hong Xu"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-029",
+    "date": "2025-01-20",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "行业研究",
+      "en": "Industry Research"
+    },
+    "policy": {
+      "zh": "烯烃催化剂；深科技；一级市场；国产替代",
+      "en": "Olefin Catalyst; Deep Tech; Primary Market; Domestic Substitution"
+    },
+    "category": {
+      "zh": "行业研究与报告",
+      "en": "Industry Research & Reports"
+    },
+    "title": {
+      "zh": "烯烃催化剂行业深度报告：创新驱动未来，国产催化剂引领烯烃行业降本增效",
+      "en": "Olefin Catalyst Industry Deep-Dive: Innovation, Domestic Substitution, and Efficiency Gains"
+    },
+    "venue": {
+      "zh": "Primary Market Deep-Tech Memo",
+      "en": "Primary Market Deep-Tech Memo"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓",
+      "en": "Hong Xu"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-030",
+    "date": "2025-01-10",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "行业研究",
+      "en": "Industry Research"
+    },
+    "policy": {
+      "zh": "SOFC；分布式发电；一级市场；产业化",
+      "en": "SOFC; Distributed Power; Primary Market; Industrialization"
+    },
+    "category": {
+      "zh": "行业研究与报告",
+      "en": "Industry Research & Reports"
+    },
+    "title": {
+      "zh": "固体氧化物燃料电池（SOFC）深度报告：分布式发电浪潮下，SOFC 或将迎来发展机遇",
+      "en": "SOFC Deep-Dive: Distributed Power and the Emerging Opportunity for Solid Oxide Fuel Cells"
+    },
+    "venue": {
+      "zh": "Primary Market Deep-Tech Memo",
+      "en": "Primary Market Deep-Tech Memo"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓",
+      "en": "Hong Xu"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-031",
+    "date": "2024-12-20",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "行业研究",
+      "en": "Industry Research"
+    },
+    "policy": {
+      "zh": "燃料电池；一级市场；产业链；商业化",
+      "en": "Fuel Cell; Primary Market; Supply Chain; Commercialization"
+    },
+    "category": {
+      "zh": "行业研究与报告",
+      "en": "Industry Research & Reports"
+    },
+    "title": {
+      "zh": "燃料电池行业深度报告：从政策驱动到市场驱动，产业链迎来黄金时代",
+      "en": "Fuel Cell Industry Deep-Dive: From Policy-Driven Growth to Market-Driven Expansion"
+    },
+    "venue": {
+      "zh": "Primary Market Deep-Tech Memo",
+      "en": "Primary Market Deep-Tech Memo"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓",
+      "en": "Hong Xu"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-032",
+    "date": "2024-12-01",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "行业研究",
+      "en": "Industry Research"
+    },
+    "policy": {
+      "zh": "氢燃料电池汽车；二级市场；政策驱动；产业化",
+      "en": "Hydrogen FCV; Secondary Market; Policy Tailwind; Industrialization"
+    },
+    "category": {
+      "zh": "行业研究与报告",
+      "en": "Industry Research & Reports"
+    },
+    "title": {
+      "zh": "氢燃料电池汽车行业深度研究报告：政策暖风频吹，产业化趋势已来",
+      "en": "Hydrogen Fuel Cell Vehicles Deep-Dive: Policy Tailwinds and Industrialization"
+    },
+    "venue": {
+      "zh": "Secondary Market Sector Report",
+      "en": "Secondary Market Sector Report"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓",
+      "en": "Hong Xu"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-033",
+    "date": "2024-11-20",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "行业研究",
+      "en": "Industry Research"
+    },
+    "policy": {
+      "zh": "固态电池；二级市场；产业化；技术路线",
+      "en": "Solid-state Battery; Secondary Market; Industrialization; Technology Pathways"
+    },
+    "category": {
+      "zh": "行业研究与报告",
+      "en": "Industry Research & Reports"
+    },
+    "title": {
+      "zh": "固态电池深度报告：十年饮冰，难凉热血，产业化破晓而出",
+      "en": "Solid-State Batteries Deep-Dive: A Long-Horizon Bet Entering Industrialization"
+    },
+    "venue": {
+      "zh": "Secondary Market Sector Report",
+      "en": "Secondary Market Sector Report"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓",
+      "en": "Hong Xu"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-034",
+    "date": "2024-11-05",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "行业研究",
+      "en": "Industry Research"
+    },
+    "policy": {
+      "zh": "燃料电池；行业跟踪；商业化；政策技术共振",
+      "en": "Fuel Cell; Sector Tracking; Commercialization; Policy-Technology Resonance"
+    },
+    "category": {
+      "zh": "行业研究与报告",
+      "en": "Industry Research & Reports"
+    },
+    "title": {
+      "zh": "燃料电池行业跟踪报告：政策与技术共振，商业化提速",
+      "en": "Fuel Cell Tracking Report: Policy and Technology Resonance Accelerating Commercialization"
+    },
+    "venue": {
+      "zh": "Secondary Market Sector Report",
+      "en": "Secondary Market Sector Report"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓",
+      "en": "Hong Xu"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-035",
+    "date": "2024-10-20",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "行业研究",
+      "en": "Industry Research"
+    },
+    "policy": {
+      "zh": "新能源材料；关键矿物；膜电极；功能材料",
+      "en": "New Energy Materials; Critical Minerals; MEA; Functional Materials"
+    },
+    "category": {
+      "zh": "行业研究与报告",
+      "en": "Industry Research & Reports"
+    },
+    "title": {
+      "zh": "新能源材料行业研究：关键矿物、膜电极与高端功能材料",
+      "en": "New Energy Materials Industry Research: Critical Minerals, MEAs, and Advanced Functional Materials"
+    },
+    "venue": {
+      "zh": "Secondary Market Sector Report",
+      "en": "Secondary Market Sector Report"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓",
+      "en": "Hong Xu"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-036",
+    "date": "2024-10-01",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "行业研究",
+      "en": "Industry Research"
+    },
+    "policy": {
+      "zh": "电化学储能；氢能系统；技术比较；系统集成",
+      "en": "Electrochemical Storage; Hydrogen Systems; Comparative Study; System Integration"
+    },
+    "category": {
+      "zh": "行业研究与报告",
+      "en": "Industry Research & Reports"
+    },
+    "title": {
+      "zh": "电化学储能与氢能系统对比研究",
+      "en": "Comparative Study of Electrochemical Storage and Hydrogen Systems"
+    },
+    "venue": {
+      "zh": "Secondary Market Sector Report",
+      "en": "Secondary Market Sector Report"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓",
+      "en": "Hong Xu"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-037",
+    "date": "2024-09-15",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "行业研究",
+      "en": "Industry Research"
+    },
+    "policy": {
+      "zh": "工业韧性；供应链安全；能源转型；地缘经济",
+      "en": "Industrial Resilience; Supply Chain Security; Energy Transition; Geoeconomics"
+    },
+    "category": {
+      "zh": "行业研究与报告",
+      "en": "Industry Research & Reports"
+    },
+    "title": {
+      "zh": "能源转型中的工业韧性与供应链安全观察",
+      "en": "Industrial Resilience and Supply-Chain Security in the Energy Transition"
+    },
+    "venue": {
+      "zh": "Secondary Market Sector Report",
+      "en": "Secondary Market Sector Report"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓",
+      "en": "Hong Xu"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-038",
+    "date": "2024-08-01",
+    "displayDate": {
+      "zh": "数据库收录",
+      "en": "Database Entry"
+    },
+    "type": {
+      "zh": "数据集",
+      "en": "Dataset"
+    },
+    "policy": {
+      "zh": "数据集；目标检测；算法评估；工业数据库",
+      "en": "Dataset; Object Detection; Algorithm Evaluation; Industrial Database"
+    },
+    "category": {
+      "zh": "数据集",
+      "en": "Dataset"
+    },
+    "title": {
+      "zh": "光学目标检测算法分析与评价数据集",
+      "en": "Optical Target Detection Algorithm Analysis and Evaluation Dataset"
+    },
+    "venue": {
+      "zh": "工业和信息化部电子第五研究所数据库",
+      "en": "CEPREI Database under MIIT"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓",
+      "en": "Hong Xu"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-039",
+    "date": "2024-07-01",
+    "displayDate": {
+      "zh": "课程支持",
+      "en": "Teaching"
+    },
+    "type": {
+      "zh": "助教课程",
+      "en": "Teaching"
+    },
+    "policy": {
+      "zh": "教学；ETH Zurich；电化学能源系统；教程",
+      "en": "Teaching; ETH Zurich; Electrochemical Energy Systems; Tutorial"
+    },
+    "category": {
+      "zh": "课程与教学",
+      "en": "Teaching"
+    },
+    "title": {
+      "zh": "ETH Zurich Master Course Tutorial: Engineering of Electrochemical Energy Systems",
+      "en": "ETH Zurich Master Course Tutorial: Engineering of Electrochemical Energy Systems"
+    },
+    "venue": {
+      "zh": "ETH Zurich",
+      "en": "ETH Zurich"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓",
+      "en": "Hong Xu"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "原站链接",
+      "en": "Legacy link"
+    }
+  },
+  {
+    "id": "pub-040",
+    "date": "2025-11-05",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Forum"
+    },
+    "policy": {
+      "zh": "EU Hydrogen Week；氢能政策；欧洲产业；论坛",
+      "en": "EU Hydrogen Week; Hydrogen Policy; European Industry; Forum"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "EU Hydrogen Week 2025",
+      "en": "EU Hydrogen Week 2025"
+    },
+    "venue": {
+      "zh": "EU Hydrogen Week",
+      "en": "EU Hydrogen Week"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-041",
+    "date": "2025-10-10",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Forum"
+    },
+    "policy": {
+      "zh": "Salzburg Global；全球治理；能源转型；领导力",
+      "en": "Salzburg Global; Global Governance; Energy Transition; Leadership"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "Salzburg Global Seminar",
+      "en": "Salzburg Global Seminar"
+    },
+    "venue": {
+      "zh": "Salzburg Global Seminar",
+      "en": "Salzburg Global Seminar"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-042",
+    "date": "2025-09-20",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Forum"
+    },
+    "policy": {
+      "zh": "青年领导力；全球治理；跨界交流；Salzburg",
+      "en": "Youth Leadership; Global Governance; Cross-sector Exchange; Salzburg"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "Global Youth Leadership Forum (Salzburg)",
+      "en": "Global Youth Leadership Forum (Salzburg)"
+    },
+    "venue": {
+      "zh": "Global Youth Leadership Forum",
+      "en": "Global Youth Leadership Forum"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-043",
+    "date": "2025-09-01",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Forum"
+    },
+    "policy": {
+      "zh": "St. Gallen Symposium；全球对话；能源与产业；青年领袖",
+      "en": "St. Gallen Symposium; Global Dialogue; Energy and Industry; Young Leaders"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "St. Gallen Symposium",
+      "en": "St. Gallen Symposium"
+    },
+    "venue": {
+      "zh": "St. Gallen Symposium",
+      "en": "St. Gallen Symposium"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-044",
+    "date": "2025-08-15",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Forum"
+    },
+    "policy": {
+      "zh": "UNECE；氢能工作组；标准；国际协调",
+      "en": "UNECE; Hydrogen Working Group; Standards; International Coordination"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "UNECE Hydrogen Task Force / Working Group",
+      "en": "UNECE Hydrogen Task Force / Working Group"
+    },
+    "venue": {
+      "zh": "UNECE",
+      "en": "UNECE"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-045",
+    "date": "2025-08-01",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Forum"
+    },
+    "policy": {
+      "zh": "OIES；能源研究；氢能；关键矿物",
+      "en": "OIES; Energy Studies; Hydrogen; Critical Minerals"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "Oxford Institute for Energy Studies 研究交流",
+      "en": "Oxford Institute for Energy Studies Research Exchange"
+    },
+    "venue": {
+      "zh": "Oxford Institute for Energy Studies",
+      "en": "Oxford Institute for Energy Studies"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-046",
+    "date": "2025-07-15",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Forum"
+    },
+    "policy": {
+      "zh": "UNFCCC；波恩；气候治理；能源转型",
+      "en": "UNFCCC; Bonn; Climate Governance; Energy Transition"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "UNFCCC Bonn Climate Change Conference",
+      "en": "UNFCCC Bonn Climate Change Conference"
+    },
+    "venue": {
+      "zh": "UNFCCC Bonn Climate Change Conference",
+      "en": "UNFCCC Bonn Climate Change Conference"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-047",
+    "date": "2025-06-25",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Forum"
+    },
+    "policy": {
+      "zh": "TUM；能源材料；学术研讨；前沿研究",
+      "en": "TUM; Energy Materials; Symposium; Frontier Research"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "TUM ENTRA Spring Symposium on Frontiers of Energy Materials",
+      "en": "TUM ENTRA Spring Symposium on Frontiers of Energy Materials"
+    },
+    "venue": {
+      "zh": "TUM ENTRA",
+      "en": "TUM ENTRA"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-048",
+    "date": "2025-06-10",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Forum"
+    },
+    "policy": {
+      "zh": "AI for Materials；跨学科；材料数据；研究活动",
+      "en": "AI for Materials; Interdisciplinary; Materials Data; Research Event"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "MuCS / AI for Materials 研究活动",
+      "en": "MuCS / AI for Materials Research Event"
+    },
+    "venue": {
+      "zh": "AI for Materials Research Event",
+      "en": "AI for Materials Research Event"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-049",
+    "date": "2025-05-20",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Forum"
+    },
+    "policy": {
+      "zh": "氢能航空；SAF；绿色基础设施；论坛",
+      "en": "Hydrogen Aviation; SAF; Green Infrastructure; Forum"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "Hydrogen Aviation / SAF / Green Infrastructure Forum",
+      "en": "Hydrogen Aviation / SAF / Green Infrastructure Forum"
+    },
+    "venue": {
+      "zh": "Hydrogen Aviation / SAF Forum",
+      "en": "Hydrogen Aviation / SAF Forum"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-050",
+    "date": "2025-05-01",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Forum"
+    },
+    "policy": {
+      "zh": "中法合作；水利；绿色氢能；培训平台",
+      "en": "Sino-French Cooperation; Water Conservancy; Green Hydrogen; Training Platform"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "中法水利与绿色氢能合作培训平台",
+      "en": "Sino-French Water Conservancy and Green Hydrogen Training Platform"
+    },
+    "venue": {
+      "zh": "Sino-French Cooperation Platform",
+      "en": "Sino-French Cooperation Platform"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-051",
+    "date": "2025-04-10",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Forum"
+    },
+    "policy": {
+      "zh": "Cambridge Judge；可持续发展；领导力；交流",
+      "en": "Cambridge Judge; Sustainability; Leadership; Exchange"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "Cambridge Judge Sustainability & Leadership Exchange",
+      "en": "Cambridge Judge Sustainability & Leadership Exchange"
+    },
+    "venue": {
+      "zh": "Cambridge Judge Business School",
+      "en": "Cambridge Judge Business School"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-052",
+    "date": "2025-03-25",
+    "displayDate": {
+      "zh": "2025",
+      "en": "2025"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Forum"
+    },
+    "policy": {
+      "zh": "欧洲研讨；能源；材料；跨学科",
+      "en": "European Workshop; Energy; Materials; Interdisciplinary"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "欧洲能源与材料跨学科研讨活动",
+      "en": "European Interdisciplinary Workshop on Energy and Materials"
+    },
+    "venue": {
+      "zh": "European Workshop Series",
+      "en": "European Workshop Series"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-053",
+    "date": "2024-12-05",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Poster"
+    },
+    "policy": {
+      "zh": "ECS；邀请报告；电化学；成像诊断",
+      "en": "ECS; Invited Talk; Electrochemistry; Imaging Diagnostics"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "ECS Atlanta Invited Talk",
+      "en": "ECS Atlanta Invited Talk"
+    },
+    "venue": {
+      "zh": "ECS Atlanta",
+      "en": "ECS Atlanta"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-054",
+    "date": "2024-11-10",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Poster"
+    },
+    "policy": {
+      "zh": "ECS；海报；operando 诊断；电化学",
+      "en": "ECS; Poster; Operando Diagnostics; Electrochemistry"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "ECS Electrochemistry Poster on Operando Diagnostics",
+      "en": "ECS Electrochemistry Poster on Operando Diagnostics"
+    },
+    "venue": {
+      "zh": "Electrochemical Society",
+      "en": "Electrochemical Society"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-055",
+    "date": "2024-10-15",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Poster"
+    },
+    "policy": {
+      "zh": "PSI；同步辐射；成像会议；展示",
+      "en": "PSI; Synchrotron; Imaging Conference; Presentation"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "PSI Synchrotron Imaging Conference Presentation",
+      "en": "PSI Synchrotron Imaging Conference Presentation"
+    },
+    "venue": {
+      "zh": "Paul Scherrer Institute",
+      "en": "Paul Scherrer Institute"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-056",
+    "date": "2024-09-15",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Poster"
+    },
+    "policy": {
+      "zh": "PEMFC；水管理；海报；液水行为",
+      "en": "PEMFC; Water Management; Poster; Liquid Water Behavior"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "PEMFC Water Management Poster",
+      "en": "PEMFC Water Management Poster"
+    },
+    "venue": {
+      "zh": "Fuel Cell Poster Session",
+      "en": "Fuel Cell Poster Session"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-057",
+    "date": "2024-08-20",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Poster"
+    },
+    "policy": {
+      "zh": "低温启动；海报；燃料电池；诊断",
+      "en": "Cold Start; Poster; Fuel Cell; Diagnostics"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "Low-Temperature Startup Diagnostics Poster",
+      "en": "Low-Temperature Startup Diagnostics Poster"
+    },
+    "venue": {
+      "zh": "Cold-start Diagnostics Session",
+      "en": "Cold-start Diagnostics Session"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-058",
+    "date": "2024-07-20",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Poster"
+    },
+    "policy": {
+      "zh": "催化层；可视化；专题报告；PEMFC",
+      "en": "Catalyst Layer; Visualization; Presentation; PEMFC"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "Catalyst-Layer Water Visualization Presentation",
+      "en": "Catalyst-Layer Water Visualization Presentation"
+    },
+    "venue": {
+      "zh": "Electrode Visualization Session",
+      "en": "Electrode Visualization Session"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-059",
+    "date": "2024-06-20",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Poster"
+    },
+    "policy": {
+      "zh": "断层成像；Radiography；研讨会；能源诊断",
+      "en": "Tomography; Radiography; Workshop; Energy Diagnostics"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "Tomography / Radiography Workshop Contribution",
+      "en": "Tomography / Radiography Workshop Contribution"
+    },
+    "venue": {
+      "zh": "Tomography / Radiography Workshop",
+      "en": "Tomography / Radiography Workshop"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-060",
+    "date": "2024-05-20",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Poster"
+    },
+    "policy": {
+      "zh": "能源材料；会议报告；表征；成像",
+      "en": "Energy Materials; Conference Presentation; Characterization; Imaging"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "Energy Materials Conference Presentation",
+      "en": "Energy Materials Conference Presentation"
+    },
+    "venue": {
+      "zh": "Energy Materials Conference",
+      "en": "Energy Materials Conference"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  },
+  {
+    "id": "pub-061",
+    "date": "2024-04-20",
+    "displayDate": {
+      "zh": "2024",
+      "en": "2024"
+    },
+    "type": {
+      "zh": "学术会议",
+      "en": "Conference / Poster"
+    },
+    "policy": {
+      "zh": "Operando 诊断；专题报告；燃料电池；能源材料",
+      "en": "Operando Diagnostics; Special Presentation; Fuel Cell; Energy Materials"
+    },
+    "category": {
+      "zh": "学术会议与论坛",
+      "en": "Conferences & Forums"
+    },
+    "title": {
+      "zh": "Operando Diagnostics Special Presentation",
+      "en": "Operando Diagnostics Special Presentation"
+    },
+    "venue": {
+      "zh": "Operando Diagnostics Session",
+      "en": "Operando Diagnostics Session"
+    },
+    "summary": {
+      "zh": "",
+      "en": ""
+    },
+    "slug": "#",
+    "pdf": "#",
+    "authors": {
+      "zh": "徐泓；合作研究团队",
+      "en": "Hong Xu; Collaborating Research Team"
+    },
+    "link": "https://horizon.h-xu.com/cn-research.html",
+    "linkLabel": {
+      "zh": "活动链接",
+      "en": "Event link"
+    }
+  }
+]

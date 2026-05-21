@@ -1,0 +1,498 @@
+{
+  "nav": {
+    "history": "HISTORY",
+    "hedge": "HEDGE",
+    "horizon": "HORIZON",
+    "about": "A propos",
+    "team": "Equipe",
+    "library": "Bibliotheque",
+    "talks": "Interventions",
+    "news": "Actualites",
+    "publications": "Publications",
+    "search": "Recherche",
+    "access": "Acces"
+  },
+  "team": {
+    "hero": {
+      "eyebrow": "Notre equipe",
+      "title": "Equipe 3H Lab",
+      "summary": "Une structure de laboratoire pilotee par l'humain et soutenue par des agents IA pour la recherche, l'infrastructure et la coordination."
+    }
+  },
+  "header": {
+    "mega": {
+      "tracksTitle": "Axes de recherche",
+      "featuredTitle": "Experiences choisies"
+    }
+  },
+  "common": {
+    "actions": {
+      "exploreTracks": "Explorer les axes",
+      "viewExperiments": "Voir les experiences",
+      "requestAccess": "Demander l'acces",
+      "learnMore": "En savoir plus",
+      "openLibrary": "Ouvrir la bibliotheque"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Laboratoire virtuel Hong Xu",
+      "title": "Au croisement de la science, de l'industrie et de la politique.",
+      "summary": "Un laboratoire virtuel personnel pour les systemes energetiques propres, la traduction industrielle, la durabilite numerique et les infrastructures de connaissance pilotees par l'IA.",
+      "path": "PEK → CDG → HAM → MUC → ZRH → ?",
+      "panelLabel": "Direction actuelle",
+      "panelTitle": "Construire une durabilite numerique pour la transition propre",
+      "panelText": "Cette premiere version presente le laboratoire comme une plateforme de recherche et de collaboration, prete pour une future synchronisation Google Sheet.",
+      "slides": [
+        { "eyebrow": "Helios Lab", "title": "Au croisement de la science, de l'industrie et de la politique.", "summary": "Un laboratoire virtuel personnel pour l'energie propre, la traduction industrielle et la durabilite numerique.", "primaryLabel": "Explorer les axes", "primaryHref": "/tracks.html", "secondaryLabel": "Voir les experiences", "secondaryHref": "/experiments.html", "tags": ["Transition", "Hydrogene", "Politique"], "path": "PEK → CDG → HAM → MUC → ZRH → ?" },
+        { "eyebrow": "Helios Lab", "title": "Des systemes hydrogene vers la traduction industrielle.", "summary": "Relier profondeur scientifique et impact deployable.", "primaryLabel": "Bibliotheque", "primaryHref": "/library.html", "secondaryLabel": "Interventions", "secondaryHref": "/talks.html", "tags": ["Piles", "Brevets", "Industrie"], "path": "Laboratoire → industrie" },
+        { "eyebrow": "Helios Lab", "title": "Des systemes de connaissance pilotes par l'IA pour l'energie.", "summary": "Graphes, recherche et aide a la decision au croisement des domaines.", "primaryLabel": "Notes", "primaryHref": "/notes.html", "secondaryLabel": "Acces", "secondaryHref": "/access.html", "tags": ["IA", "Graphes", "Retrieval"], "path": "Preuve → structure → action" },
+        { "eyebrow": "Helios Lab", "title": "Des dialogues mondiaux nourris par la preuve technique.", "summary": "Relier forums multilateraux, cooperation industrielle et recherche.", "primaryLabel": "Talks", "primaryHref": "/talks.html", "secondaryLabel": "A propos", "secondaryHref": "/about.html", "tags": ["UNECE", "UNFCCC", "Forums"], "path": "Science → industrie → dialogue" },
+        { "eyebrow": "Helios Lab", "title": "Une biographie de recherche traduite en interface.", "summary": "Pas une page CV, mais un systeme pour projets, notes et collaboration.", "primaryLabel": "A propos", "primaryHref": "/about.html", "secondaryLabel": "Acces", "secondaryHref": "/access.html", "tags": ["Biographie", "Recherche", "Collaboration"], "path": "Trajectoire → methode → plateforme" },
+        { "eyebrow": "Helios Lab", "title": "Public a l'exterieur, structure a l'interieur.", "summary": "Une coque GitHub Pages aujourd'hui, avec des couches controlees demain.", "primaryLabel": "Acces", "primaryHref": "/access.html", "secondaryLabel": "Bibliotheque", "secondaryHref": "/library.html", "tags": ["GitHub Pages", "Google Sheet", "Acces controle"], "path": "Coque statique → interface sure" }
+      ]
+    },
+    "focus": {
+      "title": "Priorites actuelles",
+      "summary": "Le site ne doit pas ressembler a un CV statique, mais a une interface de travail organisee autour des systemes de transition.",
+      "items": [
+        { "title": "Systemes hydrogene", "text": "Diagnostic, efficacite et infrastructures de transition." },
+        { "title": "Systemes de connaissance IA", "text": "Recherche, graphes et aide a la decision." },
+        { "title": "Transition industrielle", "text": "Transformer la recherche en action intersectorielle." }
+      ]
+    },
+    "tracks": { "title": "Axes de recherche" },
+    "spotlight": {
+      "title": "Priorites actuelles",
+      "eyebrow": "Six priorites",
+      "summary": "Le niveau strategique actuel s'organise autour de six themes relies aux ressources, aux systemes industriels et aux intelligences emergentes.",
+      "detailLabel": "Portee strategique future",
+      "items": [
+        { "key": "renewable", "title": "Energies renouvelables", "detail": "Les energies renouvelables restent la base des futurs systemes energetiques et reconfigurent le rythme de la decarbonation, du stockage et du couplage regional." },
+        { "key": "critical", "title": "Mineraux critiques", "detail": "Les mineraux critiques deviennent une contrainte amont majeure de la transition industrielle, faisant de la securite des ressources et de la resilience des chaines d'approvisionnement des enjeux centraux." },
+        { "key": "circular", "title": "Economie circulaire", "detail": "L'economie circulaire devient une logique concurrentielle nouvelle, a l'intersection des couts, de l'efficacite et de la conformite reglementaire." },
+        { "key": "embodied", "title": "Intelligence incarnee", "detail": "L'intelligence incarnee deplace l'IA du traitement de l'information vers l'action dans le monde reel, avec des consequences pour la robotique et les systemes industriels." },
+        { "key": "genai", "title": "GenAI", "detail": "La portee strategique de GenAI depasse la generation de contenu: elle devient une infrastructure pour comprimer la connaissance, assister la decision et coordonner plusieurs domaines." },
+        { "key": "lowalt", "title": "Economie basse altitude", "detail": "L'economie basse altitude relie transport, logistique, capteurs, gouvernance urbaine et fabrication d'equipements dans un nouvel espace de croissance." }
+      ]
+    },
+    "pathway": {
+      "title": "Trajectoire mondiale",
+      "summary": "Plus qu'une simple chronologie, cette ligne raconte une cartographie personnelle faite d'aeroports, de langues et de deplacements intellectuels.",
+      "nodes": [
+        { "code": "PEK", "city": "", "country": "中国", "greeting": "NǐHǎo<br>Pekin", "note": "Point de depart, ou se forment d'abord la discipline, l'endurance et un instinct d'ingenierie." },
+        { "code": "CDG", "city": "", "country": "法国", "greeting": "Bonjour<br>Paris", "note": "Premiere entree reelle dans un espace europeen, ou le regard passe du local au multiculturel." },
+        { "code": "HAM", "city": "", "country": "德国", "greeting": "MoinMoin<br>Hambourg", "note": "Une perspective industrielle du nord qui renforce la sensibilite aux systemes, a la fabrication et a l'echelle." },
+        { "code": "MUC", "city": "", "country": "德国", "greeting": "Servus<br>Munich", "note": "L'approfondissement en science des materiaux et en ingenierie construit une base technique plus rigoureuse." },
+        { "code": "ZRH", "city": "", "country": "瑞士", "greeting": "Grüezi<br>Zurich", "note": "Phase de consolidation scientifique, ou methode, experimentation et credibilite se rejoignent." },
+        { "code": "MUC", "city": "", "country": "德国", "greeting": "Servus<br>Munich", "note": "Retour vers la traduction industrielle et la logique de chaine de valeur." },
+        { "code": "LHR", "city": "", "country": "英国", "greeting": "Hello<br>Londres", "note": "Think tanks, politique et dialogue global entrent davantage dans le cadre et changent l'echelle de lecture." },
+        { "code": "FRA", "city": "", "country": "德国", "greeting": "Ei Gude<br>Francfort", "note": "Finance, industrie et coordination internationale commencent a se croiser, rendant la couche strategique plus lisible.", "highlight": true },
+        { "code": "CDG", "city": "", "country": "法国", "greeting": "Bonjour<br>Paris", "note": "Paris revient comme boucle de cooperation, reliant institutions, plateformes et une nouvelle interface europeenne.", "highlight": true },
+        { "code": "TRN", "city": "", "country": "意大利", "greeting": "Ciao<br>Turin", "note": "L'application de l'ingenierie et la traduction industrielle se rapprochent encore, faisant de Turin la station la plus recente.", "highlight": true }
+      ]
+    },
+    "collaboration": {
+      "title": "Collaboration scientifique",
+      "eyebrow": "Reseau et cooperation",
+      "subtitle": "Une matrice d'institutions, de projets et de liens internationaux",
+      "summary": "Ce module pourra devenir une couche de collaboration vivante, avec des chiffres a gauche et un globe lent a droite.",
+      "stats": [
+        { "value": "15", "label": "Articles", "text": "Productions scientifiques et highlights." },
+        { "value": "5", "label": "Brevets", "text": "Travaux relies au transfert industriel." },
+        { "value": "48h", "label": "Campagnes", "text": "Operations de recherche intensives." },
+        { "value": "20+", "label": "Dialogues", "text": "Sessions et interventions internationales." },
+        { "value": "EU-Asia", "label": "Portee", "text": "Cooperations entre Europe et Asie." },
+        { "value": "Next-Gen", "label": "Education", "text": "Tutorat et formation des nouvelles generations." }
+      ],
+      "logos": ["ETH", "PSI", "TUM", "LMU", "XFEL", "UNECE"]
+    },
+    "news": { "title": "Actualites recentes" },
+    "cta": {
+      "eyebrow": "Collaborer avec le labo",
+      "title": "Une plateforme personnelle pour la recherche, les partenariats et l'echange strategique",
+      "summary": "La couche publique reste ouverte. Les couches controlees pourront ensuite relier ressources privees et tableaux de bord."
+    }
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "A propos du labo",
+      "title": "Une pratique de recherche entre science, industrie et politique",
+      "summary": "Cette page transforme une biographie en methode de travail, avec profondeur interdisciplinaire et vision de durabilite numerique."
+    },
+    "intro": {
+      "title": "Biographie en mouvement",
+      "body": "Hong Xu relie recherche en energie, implementation industrielle et dialogue politique. Le labo n'est pas une archive CV, mais une interface de connaissance et de collaboration."
+    },
+    "chapters": {
+      "title": "Quatre chapitres",
+      "items": [
+        { "title": "Fondations academiques", "text": "ETH Zurich, LMU, TUM, PSI, European XFEL et IPP ont forme une base scientifique solide." },
+        { "title": "Traduction industrielle", "text": "Les collaborations avec Toyota, Freudenberg et Infineon relient recherche et impact industriel." },
+        { "title": "Engagement politique global", "text": "Le travail s'etend de l'ingenierie aux dialogues multilateraux." },
+        { "title": "Vision de durabilite numerique", "text": "La prochaine couche integrera graphes de connaissance, IA et infrastructures numeriques resilientes." }
+      ]
+    },
+    "metrics": {
+      "title": "Marqueurs choisis",
+      "items": [
+        { "value": "15", "label": "Articles", "text": "Productions et faits marquants de recherche." },
+        { "value": "5", "label": "Brevets", "text": "Reflet de la traduction technique et industrielle." },
+        { "value": "48h", "label": "Campagnes", "text": "Des campagnes intenses comme methode operationnelle." },
+        { "value": "Global", "label": "Forums", "text": "Conferences invitees et sessions politiques." }
+      ]
+    },
+    "timeline": {
+      "title": "Etapes",
+      "items": [
+        { "year": "MSc", "title": "LMU / TUM", "text": "Formation conjointe en science des materiaux." },
+        { "year": "PhD", "title": "ETH Zurich", "text": "Recherche sur les energies renouvelables." },
+        { "year": "Research", "title": "PSI / European XFEL / IPP", "text": "Materiaux, imagerie et infrastructures scientifiques." },
+        { "year": "Industry", "title": "Toyota / Freudenberg / Infineon", "text": "Translation technique et cooperation industrielle." },
+        { "year": "Policy", "title": "UNECE / UNFCCC / Global forums", "text": "Groupes d'experts et dialogues de transition." }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Materiaux ouverts",
+      "title": "Ouvrir progressivement la bibliotheque et les couches controlees",
+      "summary": "Cette premiere version montre la structure avant l'arrivee de ressources publiques et privees."
+    }
+  },
+  "tracks": {
+    "hero": {
+      "eyebrow": "Axes de recherche",
+      "title": "Six axes pour organiser la connaissance du labo",
+      "summary": "Ces axes definissent la maniere dont projets, notes, ressources et collaborations se connectent."
+    },
+    "relatedLabel": "Angle de travail",
+    "map": {
+      "title": "Relations entre axes",
+      "summary": "Les axes se croisent comme un reseau entre materiaux, systemes, politique et infrastructures numeriques."
+    }
+  },
+  "experiments": {
+    "hero": {
+      "eyebrow": "Experiences",
+      "title": "Projets, prototypes et systemes de travail",
+      "summary": "Une premiere couche editoriale pour cas d'usage, traduction technique et outils de connaissance."
+    }
+  },
+  "notes": {
+    "hero": {
+      "eyebrow": "Notes",
+      "title": "Observations, memos et reflexions",
+      "summary": "Un espace public reliant detail de recherche et perspective operationnelle."
+    }
+  },
+  "library": {
+    "hero": {
+      "eyebrow": "Bibliotheque",
+      "title": "Public maintenant, controle plus tard",
+      "summary": "La bibliotheque gardera les ressources publiques simples tout en reservant un flux controle."
+    }
+  },
+  "talks": {
+    "hero": {
+      "eyebrow": "Interventions",
+      "title": "Sessions, forums et dialogues",
+      "summary": "Un espace pour conferences invitees, moderation et archives d'evenements."
+    }
+  },
+  "history": {
+    "nav": {
+      "founder": "Fondateur et parcours",
+      "tech": "Technologie cle",
+      "library": "Publications et brevets",
+      "honors": "Distinctions"
+    },
+    "hero": {
+      "eyebrow": "HISTORY",
+      "title": "Fondations scientifiques et credibilite technique",
+      "summary": "Cette page rassemble le parcours du fondateur, les preuves scientifiques, les points forts de l'imagerie PSI, les publications, les brevets et les distinctions."
+    },
+    "founder": {
+      "title": "Fondateur et parcours",
+      "summary": "Une trajectoire de recherche allant de Pekin a Zurich, ancree dans ETH Zurich, soutenue par le SNSF et approfondie par l'imagerie avancee.",
+      "gantt": {
+        "ageLabel": "Age",
+        "legend": [
+          { "key": "family", "label": "Famille et croissance" },
+          { "key": "study", "label": "Etudes et formation" },
+          { "key": "career", "label": "Recherche et industrie" },
+          { "key": "milestone", "label": "Jalons" }
+        ],
+        "ageTicks": [10, 15, 20, 25, 30, 35],
+        "yearTicks": [2006, 2011, 2016, 2021, 2026, 2031],
+        "entries": [
+          {
+            "start": 10,
+            "end": 16,
+            "type": "family",
+            "range": "10-16 ans",
+            "title": "Education heureuse dans la ville natale",
+            "subtitle": "Origine de la methode, de la curiosite et de l'autonomie"
+          },
+          {
+            "start": 16,
+            "end": 20,
+            "type": "study",
+            "range": "16-20 ans (2009-2013)",
+            "title": "Beijing Jiaotong University",
+            "subtitle": "Base d'ingenierie et formation analytique"
+          },
+          {
+            "start": 20,
+            "end": 21,
+            "type": "study",
+            "range": "20-21 ans",
+            "title": "Immersion linguistique",
+            "subtitle": "Anglais, francais et allemand"
+          },
+          {
+            "start": 21,
+            "end": 22,
+            "type": "study",
+            "range": "21-22 ans",
+            "title": "Universite de Rennes 1",
+            "subtitle": "Entree europeenne et bascule interculturelle"
+          },
+          {
+            "start": 22,
+            "end": 23,
+            "type": "study",
+            "range": "22-23 ans",
+            "title": "Technical University of Munich",
+            "subtitle": "Approfondissement en science des materiaux et ingenierie"
+          },
+          {
+            "start": 24,
+            "end": 28,
+            "type": "career",
+            "range": "24-28 ans (2017-2021)",
+            "title": "ETH Zurich",
+            "subtitle": "Doctorat en energie renouvelable et construction d'un systeme scientifique"
+          },
+          {
+            "start": 28,
+            "end": 32,
+            "type": "career",
+            "range": "28-32 ans (2021-2025)",
+            "title": "Freudenberg Group",
+            "subtitle": "Translation industrielle, gestion technologique et collaboration globale"
+          },
+          {
+            "start": 33,
+            "end": 34,
+            "type": "career",
+            "range": "33 ans (2026)",
+            "title": "CDI MBA et Heraeus Group",
+            "subtitle": "Formation managériale et nouvelle plateforme industrielle"
+          }
+        ],
+        "milestones": [
+          { "year": 2009, "title": "Examen du secondaire", "text": "Premier tournant vers une trajectoire scientifique" },
+          { "year": 2013, "title": "Entree en licence a BJTU", "text": "Debut formel de la formation en ingenierie et materiaux" },
+          { "year": 2017, "title": "Bourse d'excellence du gouvernement suisse", "text": "Entree dans la phase doctorale a ETH Zurich" },
+          { "year": 2021, "title": "Entree chez Freudenberg", "text": "Passage de la deep tech au cadre industriel" },
+          { "year": 2026, "title": "CDI MBA et Heraeus", "text": "Nouvelle etape en management et coordination industrielle" }
+        ]
+      },
+      "items": [
+        { "label": "Fondateur", "value": "Dr. Hong Xu" },
+        { "label": "Doctorat", "value": "ETH Zurich" },
+        { "label": "Financement", "value": "Recherche soutenue par le SNSF" },
+        { "label": "Trajet", "value": "PEK → ZRH" }
+      ],
+      "highlights": [
+        "Doctorat ETH Zurich en energie renouvelable",
+        "Campagnes experimentales soutenues par PSI",
+        "Interface entre science des materiaux et energie"
+      ]
+    },
+    "tech": {
+      "title": "Technologie cle",
+      "eyebrow": "Point fort de recherche",
+      "headline": "X-ray CT ultra-rapide (0,1s) et haute resolution (0,4 um)",
+      "summary": "La couche technique montre comment l'imagerie avancee est devenue un levier de preuve, de diagnostic et de transfert industriel.",
+      "tags": ["PSI", "0.1s", "0.4um", "X-ray CT"],
+      "highlights": [
+        { "label": "Infrastructure", "value": "Paul Scherrer Institute", "text": "Recherche a l'interface entre imagerie, energie et materiaux." },
+        { "label": "Impact", "value": "Highlights reconnus par PSI", "text": "Des sorties scientifiques construites par des campagnes intensives." },
+        { "label": "Translation", "value": "Vers Toyota", "text": "Le diagnostic devient une interface entre science et industrie." }
+      ]
+    },
+    "library": {
+      "title": "Bibliotheque",
+      "stats": [
+        { "value": "15+", "label": "Publications", "text": "Une base publique de travaux et de resultats." },
+        { "value": "500+", "label": "Citations", "text": "Visibilite academique et pertinence transversale." },
+        { "value": "5", "label": "Brevets", "text": "Preuves de traduction technologique." }
+      ],
+      "filters": {
+        "all": "Tout",
+        "publication": "Publications",
+        "patent": "Brevets"
+      }
+    },
+    "honors": {
+      "title": "Distinctions"
+    }
+  },
+  "hedge": {
+    "nav": {
+      "hydrogen": "Strategie hydrogene",
+      "market": "Intelligence de marche",
+      "vc": "Venture capital",
+      "ai": "Efficacite IA",
+      "transfer": "Transfert technologique"
+    },
+    "hero": {
+      "eyebrow": "HEDGE",
+      "title": "Strategie et gestion de la valeur",
+      "summary": "Cette page organise la couche presente: hydrogene, valorisation, logique venture, efficacite IA et transferts entre institutions et industrie."
+    },
+    "sections": [
+      { "code": "01", "anchor": "hedge-hydrogen", "title": "Hydrogen Strategy", "text": "Feuilles de route, LCOH et chemins de traduction industrielle.", "meta": "Focus actuel", "detail": "Relier physique du systeme et logique strategique.", "points": ["Roadmaps hydrogene et systemes hybrides", "Analyse LCOH et arbitrages d'infrastructure", "Passage du laboratoire a l'implementation"] },
+      { "code": "02", "anchor": "hedge-market", "title": "Market Intelligence", "text": "Lecture des actions energie et des logiques de valorisation deep tech.", "meta": "Marche", "detail": "Croiser recherche, industrie et capital.", "points": ["Actions A-share et US energie", "Criteres de valorisation des materiaux avances", "Analyse par chaine de valeur"] },
+      { "code": "03", "anchor": "hedge-vc", "title": "Venture Capital", "text": "Recherche d'investissement pour l'energie et les materiaux du seed a la serie A.", "meta": "Capital", "detail": "Penser le risque avec une profondeur technique.", "points": ["Due diligence technologique", "Logique seed vers serie A", "Lecture des modeles de commercialisation"] },
+      { "code": "04", "anchor": "hedge-ai", "title": "AI Efficiency", "text": "Modeles pilotes par IA pour optimiser les systemes energetiques hybrides.", "meta": "IA appliquee", "detail": "Transformer les graphes et donnees en decisions.", "points": ["Optimisation des systemes hybrides", "Knowledge graphs et aide a la decision", "IA comme couche d'efficacite"] },
+      { "code": "05", "anchor": "hedge-transfer", "title": "Tech Transfer", "text": "Gestion de projets Swiss-Japan et collaborations avec Toyota, Infineon et Freudenberg.", "meta": "Translation", "detail": "Faire passer une preuve technique dans une chaine industrielle.", "points": ["Cooperation Suisse-Japon", "Relations Toyota, Infineon, Freudenberg", "De la science a la formation et a l'usage"] }
+    ]
+  },
+  "horizon": {
+    "nav": {
+      "diplomacy": "Diplomatie climatique",
+      "thinktank": "Think tank",
+      "sustainability": "Durabilite",
+      "future": "Trajectoire future"
+    },
+    "hero": {
+      "eyebrow": "HORIZON",
+      "title": "Influence mondiale et systemes futurs",
+      "summary": "Cette page ouvre la couche globale: diplomatie climatique, institutions, durabilite et passage de l'hydrogene aux ecosystemes hybrides."
+    },
+    "sections": [
+      { "code": "01", "anchor": "horizon-diplomacy", "title": "Climate Diplomacy", "text": "Experience de moderation au Bonn Climate Change Conference et traces de travail UNECE.", "meta": "Gouvernance", "detail": "Relier preuve technique et dialogue diplomatique.", "points": ["Sessions a Bonn", "Groupes de travail UNECE", "Transition entre technique et politique"] },
+      { "code": "02", "anchor": "horizon-thinktank", "title": "Think Tank", "text": "Oxford Institute for Energy Studies, St. Gallen Symposium et autres plateformes de reflexion.", "meta": "Institutions", "detail": "Transformer la profondeur technique en narration strategique.", "points": ["Positionnement OIES", "Dialogue St. Gallen", "Extension de la voix scientifique"] },
+      { "code": "03", "anchor": "horizon-sustainability", "title": "Sustainability", "text": "Strategies ESG et gestion de la green transition avec l'eclairage de Cambridge Judge.", "meta": "Management", "detail": "Ajouter une couche de gouvernance a la transition.", "points": ["ESG au-dela de la conformite", "Green transition comme capacite de gestion", "Lecture executive de Cambridge"] },
+      { "code": "04", "anchor": "horizon-future", "title": "Future Path", "text": "Passer de l'hydrogene a un ecosysteme plus large de hybrid systems.", "meta": "A venir", "detail": "D'un vecteur unique vers une pensee systemique.", "points": ["Du recit hydrogene aux hybrid systems", "Vers l'integration systemique", "Vision centree sur resilience, efficacite et influence"] }
+    ]
+  },
+  "access": {
+    "hero": {
+      "eyebrow": "Acces",
+      "title": "Entree controlee vers les ressources privees et le tableau de bord",
+      "summary": "Cette version utilise un JSON provisoire et une connexion de demonstration tout en gardant la voie Google Sheet ouverte."
+    },
+    "info": {
+      "title": "A quoi sert cette couche",
+      "summary": "La zone d'acces convient aux ressources partenaires, briefings et vues de tableau de bord. Les donnees sensibles doivent rester hors du depot public.",
+      "items": [
+        "Telechargements prives",
+        "Vues tableau de bord partenaires",
+        "Paquets de ressources choisis",
+        "Future synchronisation Google Sheet"
+      ]
+    },
+    "note": {
+      "eyebrow": "Mode aperçu",
+      "text": "La connexion actuelle sert uniquement de demonstration front-end. La vraie verification doit vivre dans un service leger."
+    },
+    "form": {
+      "username": "Nom d'utilisateur",
+      "password": "Mot de passe",
+      "submit": "Connexion aperçu",
+      "hint": "N'importe quel nom non vide fonctionne dans cette demonstration.",
+      "success": "Session d'aperçu creee. Redirection..."
+    }
+  },
+  "dashboard": {
+    "hero": {
+      "eyebrow": "Dashboard",
+      "title": "Un espace de travail clair pour le contenu controle",
+      "summary": "Cette page montre comment organiser mises a jour, telechargements et perimetres d'acces sans exposer d'information sensible."
+    },
+    "previewRole": "Acces aperçu",
+    "actions": { "signOut": "Se deconnecter" },
+    "sections": {
+      "updates": "Dernieres mises a jour",
+      "files": "Fichiers et ressources",
+      "profile": "Resume du profil",
+      "activity": "Activite et notes d'implementation"
+    }
+  },
+  "publications": {
+    "hero": {
+      "eyebrow": "Publications",
+      "title": "Publications",
+      "summary": "Une page structuree pour les articles publics, les textes de politique, les notes de recherche et les telechargements."
+    },
+    "searchLabel": "Recherche",
+    "searchPlaceholder": "Rechercher par mots-cles",
+    "sortLabel": "Trier par",
+    "sortDateDesc": "Date de publication",
+    "sortDateAsc": "Les plus anciens d'abord",
+    "sortTitleAsc": "Titre A-Z",
+    "resultsLabel": "resultat(s)",
+    "filterTitle": "Filtrer par",
+    "policyTitle": "Themes",
+    "typeTitle": "Type de contenu",
+    "readMore": "Lire"
+  },
+  "news": {
+    "hero": {
+      "eyebrow": "News",
+      "title": "Actualites",
+      "summary": "Une page structuree pour consulter les actualites, observations et mises a jour par categorie, avec un futur chemin Google Sheet reserve."
+    },
+    "allTab": "Tout",
+    "resultsLabel": "articles",
+    "readMore": "Lire plus",
+    "empty": "Aucun contenu n'est encore disponible dans cette categorie."
+  },
+  "search": {
+    "hero": {
+      "eyebrow": "Search",
+      "title": "Recherche globale",
+      "summary": "Rechercher a travers projets, notes, publications, actualites, interventions et pages thematiques."
+    },
+    "searchLabel": "Recherche du site",
+    "searchPlaceholder": "Saisir des mots-cles comme Hydrogen, PSI, policy ou AI",
+    "allTab": "Tout",
+    "resultsLabel": "resultats",
+    "empty": "Aucun resultat correspondant pour le moment.",
+    "types": {
+      "about": "A propos",
+      "team": "Equipe",
+      "history": "History",
+      "hedge": "Hedge",
+      "horizon": "Horizon",
+      "track": "Axe",
+      "experiment": "Experience",
+      "note": "Note",
+      "library": "Bibliotheque",
+      "talk": "Intervention",
+      "news": "Actualite",
+      "publication": "Publication"
+    }
+  },
+  "footer": {
+    "cta": {
+      "eyebrow": "Couches ouvertes et controlees",
+      "title": "Un site statique a l'exterieur, une interface de connaissance a l'interieur",
+      "summary": "La couche publique peut rester sur GitHub Pages tandis que les couches privees seront reliees a un service d'acces."
+    },
+    "meta": {
+      "description": "Un laboratoire virtuel personnel pour les systemes energetiques propres et la durabilite numerique.",
+      "location": "Europe / Asie / contextes globaux de transition"
+    },
+    "contact": {
+      "title": "Contact",
+      "summary": "Zone reservee pour contact direct, liens sociaux choisis et demandes d'acces.",
+      "email": "Email provisoire",
+      "linkedin": "LinkedIn provisoire",
+      "access": "Demande d'acces"
+    },
+    "bottom": "Premiere structure de lab.h-xu.com. Contenu provisoire JSON, pret pour une future correspondance Google Sheet."
+  }
+}

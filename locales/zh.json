@@ -1,0 +1,720 @@
+{
+  "nav": {
+    "history": "HISTORY 泓毅",
+    "hedge": "HEDGE 涵通",
+    "horizon": "HORIZON 鸿图",
+    "about": "关于",
+    "team": "团队",
+    "library": "资源库",
+    "talks": "论坛与演讲",
+    "news": "新闻",
+    "publications": "出版物",
+    "search": "搜索",
+    "access": "访问入口"
+  },
+  "team": {
+    "structureTitle": "组织架构",
+    "hero": {
+      "eyebrow": "团队",
+      "title": "3H Lab Team",
+      "summary": "一个以人类研究者为中心、以 AI 代理协同运作，并以三省六部分工组织起来的实验室团队体系。"
+    }
+  },
+  "common": {
+    "actions": {
+      "exploreTracks": "浏览方向",
+      "viewExperiments": "查看项目",
+      "requestAccess": "申请访问",
+      "learnMore": "进一步了解",
+      "openLibrary": "打开资源库"
+    }
+  },
+  "home": {
+    "hero": {
+      "panelLabel": "3H 概念",
+      "slides": [
+        {
+          "eyebrow": "3H Lab",
+          "title": "HISTORY。以科学基础建立深科技可信度。",
+          "summary": "以 ETH Zurich 博士训练、SNSF 支持研究，以及 PSI 的超高速高分辨 X-ray CT 技术为根基。",
+          "panelTitle": "HISTORY | 科学根基",
+          "panelText": "这一页承载创始人路径、核心成像技术、论文专利与荣誉体系。",
+          "panelButtonLabel": "进入 HISTORY",
+          "panelHref": "/history.html",
+          "primaryHref": "/history.html",
+          "tags": ["ETH Zurich", "PSI", "0.1s / 0.4μm"]
+        },
+        {
+          "eyebrow": "3H Lab",
+          "title": "HEDGE。以战略与价值管理承接当下。",
+          "summary": "围绕氢能战略、LCOH、市场研究、投资逻辑、AI 效率和技术转化构建当前价值层。",
+          "panelTitle": "HEDGE | 战略与价值",
+          "panelText": "这一页聚焦氢能、估值、VC、AI 效率与跨国技术转移。",
+          "panelButtonLabel": "进入 HEDGE",
+          "panelHref": "/hedge.html",
+          "primaryHref": "/hedge.html",
+          "tags": ["Hydrogen", "LCOH", "Tech Transfer"]
+        },
+        {
+          "eyebrow": "3H Lab",
+          "title": "HORIZON。以全球影响与未来系统打开愿景。",
+          "summary": "围绕气候外交、智库参与、ESG 战略，以及从 Hydrogen 走向 Hybrid Systems 的未来路径展开。",
+          "panelTitle": "HORIZON | 全球影响",
+          "panelText": "这一页关注外交、机构影响力、可持续管理与未来生态。",
+          "panelButtonLabel": "进入 HORIZON",
+          "panelHref": "/horizon.html",
+          "primaryHref": "/horizon.html",
+          "tags": ["UN Bonn", "UNECE", "Hybrid Systems"]
+        }
+      ]
+    },
+    "focus": {
+      "title": "3H 概念",
+      "summary": "3H Lab 不是传统个人主页，而是一个按方向组织的框架。HISTORY 对应过去的根基，HEDGE 对应当下的战略，HORIZON 对应未来的愿景。",
+      "items": [
+        { "number": "01", "symbol": "Hs", "title": "History", "text": "过去的科学根基，定义 3H Lab 的可信度起点。" },
+        { "number": "02", "symbol": "Hg", "title": "Hedge", "text": "当下的战略与价值管理，连接技术、资本与产业。" },
+        { "number": "03", "symbol": "Hr", "title": "Horizon", "text": "面向未来的全球影响与系统生态想象。" }
+      ]
+    },
+    "framework": {
+      "items": [
+        {
+          "title": "HISTORY | 泓毅",
+          "text": "聚焦科学根基、深科技证明、论文专利与荣誉体系。",
+          "href": "/history.html"
+        },
+        {
+          "title": "HEDGE | 涵通",
+          "text": "聚焦氢能战略、价值管理、市场 intelligence、VC 逻辑、AI 效率与技术转化。",
+          "href": "/hedge.html"
+        },
+        {
+          "title": "HORIZON | 鸿图",
+          "text": "聚焦全球影响、气候外交、智库平台、可持续战略与未来系统生态。",
+          "href": "/horizon.html"
+        }
+      ]
+    },
+    "tracks": {
+      "title": "3H 架构"
+    },
+    "spotlight": {
+      "title": "战略重点",
+      "eyebrow": "六大重点",
+      "summary": "围绕资源、产业与智能系统三条主线，当前战略重点被组织成六个相互关联的主题单元。",
+      "detailLabel": "未来战略意义",
+      "items": [
+        { "key": "renewable", "title": "可再生能源", "detail": "可再生能源将继续作为未来能源系统的底盘，不只决定电力侧脱碳速度，也会重新定义储能、氢能与跨区域能源耦合的节奏。" },
+        { "key": "critical", "title": "关键矿物", "detail": "关键矿物决定了下一阶段能源转型与高端制造的上游约束，理解资源安全、材料替代与供应链韧性将成为核心战略能力。" },
+        { "key": "circular", "title": "循环经济", "detail": "循环经济会从环保议题升级为成本、效率与政策合规共同驱动的新竞争逻辑，深刻影响材料、制造和城市系统设计。" },
+        { "key": "embodied", "title": "具身智能", "detail": "具身智能意味着 AI 将从信息处理进一步进入真实世界执行层，未来会重塑机器人、制造系统、服务场景与工业自动化边界。" },
+        { "key": "genai", "title": "GenAI", "detail": "GenAI 的战略意义不止于内容生成，而在于它将成为知识压缩、决策辅助和跨域协同的新基础设施，改变科研、产业与政策分析方式。" },
+        { "key": "lowalt", "title": "低空经济", "detail": "低空经济正在把交通、物流、遥感、城市治理与新型装备制造重新拼接成一个新生态，其长期意义在于打开近地空域这一新增量空间。" }
+      ]
+    },
+    "pathway": {
+      "title": "根基路径",
+      "summary": "这是一条开往春天的人生地铁。每一站停靠，都是一次视野与身份的重组",
+      "nodes": [
+        { "code": "PEK", "city": "", "country": "中国", "greeting": "NǐHǎo<br>北京", "note": "起点，方法感" },
+        { "code": "CDG", "city": "", "country": "法国", "greeting": "Bonjour<br>巴黎", "note": "欧洲语境，视野开始从本土走向跨文化" },
+        { "code": "HAM", "city": "", "country": "德国", "greeting": "Moin Moin<br>汉堡", "note": "制造业观察，方法感开始更偏工程与产业" },
+        { "code": "MUC", "city": "", "country": "德国", "greeting": "Servus<br>慕尼黑", "note": "材料科学训练深入展开，研究框架变得更扎实" },
+        { "code": "ZRH", "city": "", "country": "瑞士", "greeting": "Grüezi<br>苏黎世", "note": "科研整合与高强度输出这里闭环" },
+        { "code": "MUC", "city": "", "country": "德国", "greeting": "Grüß Gott<br>慕尼黑", "note": "再次回到产业转化语境，研究开始更贴近价值链" },
+        { "code": "LHR", "city": "", "country": "英国", "greeting": "Hello<br>伦敦", "note": "智库、政策与全球对话指向更大尺度" },
+        { "code": "FRA", "city": "", "country": "德国", "greeting": "Ei Gude<br>法兰克福", "note": "金融、产业与国际协作逐渐变得清晰", "highlight": true },
+        { "code": "CDG", "city": "", "country": "法国", "greeting": "Salut<br>巴黎", "note": "以巴黎为节点重新进入欧洲平台之间的联动", "highlight": true },
+        { "code": "TRN", "city": "", "country": "意大利", "greeting": "Ciao<br>都灵", "note": "工程应用与产业落地进路径上的最新一站", "highlight": true }
+      ]
+    },
+    "collaboration": {
+      "title": "科研合作",
+      "eyebrow": "科学与机构网络",
+      "subtitle": "一个由成果、资产与合作可见性构成的矩阵",
+      "summary": "这里把论文、专利、资助、国际组织参与和合作机构网络整合在一起，展示 3H Lab 从研究设施走向产业与政策平台的工作边界。",
+      "stats": [
+        { "value": "15+", "label": "学术论文", "text": "6篇一作" },
+        { "value": "500+", "label": "引用", "text": "H-index 12" },
+        { "value": "5", "label": "专利", "text": "中国 x3 / 欧盟 x2" },
+        { "value": "SNSF", "label": "资助", "text": "瑞士科研支持与可信度。" },
+        { "value": "EU", "label": "奖学金", "text": "欧洲学术流动与认可。" },
+        { "value": "Global", "label": "影响力", "text": "连接科研、产业与外交。" }
+      ],
+      "logos": ["ETH", "PSI", "TUM", "LMU", "SNSF", "UNECE"]
+    },
+    "news": {
+      "title": "新闻动态"
+    },
+    "cta": {
+      "eyebrow": "3H Lab",
+      "title": "一个同时承载科学根基、战略价值与未来愿景的结构化界面",
+      "summary": "整个网站围绕一个清晰逻辑组织：过去的根基、当下的战略、未来的鸿图，并把研究、产业与政策实践放进同一套知识框架。"
+    }
+  },
+  "history": {
+    "nav": {
+      "founder": "创始人与路径",
+      "tech": "关键技术",
+      "library": "论文与专利",
+      "honors": "荣誉墙"
+    },
+    "hero": {
+      "eyebrow": "HISTORY | 历史",
+      "title": "历史是构建认知的起点",
+      "summary": "这一页集中呈现创始人路径、科学证明、PSI 成像亮点、论文资产、专利成果与荣誉体系。"
+    },
+    "founder": {
+      "title": "Lab创始人路径",
+      "summary": "这是一条从北京出发，经慕尼黑与苏黎世延伸到全球平台的研究路径。其核心不是简单的履历累积，而是把材料、能源、成像、产业合作与国际政策逐步整合成一个可执行的方法体系。",
+      "gantt": {
+        "birth": "1993.04",
+        "ageLabel": "岁",
+        "legend": [
+          { "key": "family", "label": "家庭" },
+          { "key": "study", "label": "学术界" },
+          { "key": "intlorg", "label": "国际组织" },
+          { "key": "career", "label": "工业界" },
+          { "key": "milestone", "label": "历史事件" }
+        ],
+        "ageTicks": [15, 20, 25, 30, 35, 40],
+        "yearTicks": [2008, 2012, 2016, 2020, 2024, 2028, 2032],
+        "entries": [
+          {
+            "start": "2008.04",
+            "end": "2009.09",
+            "type": "family",
+            "title": "少年时期成长于皖南水乡",
+            "logos": [],
+            "country": "CN"
+          },
+          {
+            "start": "2009.09",
+            "end": "2013.06",
+            "type": "study",
+            "title": "16岁考入北京交通大学修读材料学",
+            "logos": ["/assets/img/org_logo/bjtu2.png"],
+            "country": "CN"
+          },
+          {
+            "start": "2014.09",
+            "end": "2016.10",
+            "type": "study",
+            "title": "在德国慕尼黑工大以及法国雷恩大学修读材料与物理学双学位",
+            "logos": ["/assets/img/org_logo/tum2.png", "/assets/img/org_logo/ur1.png"],
+            "country": "DE"
+          },
+          {
+            "start": "2017.02",
+            "end": "2021.06",
+            "type": "study",
+            "title": "进入苏黎世联邦理工修读新能源博士学位",
+            "logos": ["/assets/img/org_logo/eth.png"],
+            "country": "CH"
+          },
+          {
+            "start": "2015.05",
+            "end": "2015.07",
+            "type": "career",
+            "title": "在欧盟电子激光器公司进行成像机械设计实习",
+            "logos": ["/assets/img/org_logo/xfel.png"],
+            "country": "DE"
+          },
+          {
+            "start": "2015.12",
+            "end": "2016.06",
+            "type": "career",
+            "title": "在德国英飞凌科技从事芯片分析实习",
+            "logos": ["/assets/img/org_logo/inf.png"],
+            "country": "DE"
+          },
+          {
+            "start": "2016.12",
+            "end": "2021.02",
+            "type": "career",
+            "title": "担任保罗谢尔研究院能源部氢能研究员",
+            "logos": ["/assets/img/org_logo/psi.png"],
+            "country": "CH"
+          },
+          {
+            "start": "2017.05",
+            "end": "2019.02",
+            "type": "career",
+            "title": "负责丰田欧洲氢能合作项目担任技术转移负责人",
+            "logos": ["/assets/img/org_logo/toyota.png"],
+            "country": "DE"
+          },
+          {
+            "start": "2021.07",
+            "end": "2025.12",
+            "type": "career",
+            "title": "进入德国科德宝集团担任专家组研发工程师",
+            "logos": ["/assets/img/org_logo/freudenberg.png"],
+            "country": "DE"
+          },
+          {
+            "start": "2023.09",
+            "end": "2023.12",
+            "type": "intlorg",
+            "title": "在牛津能源研究所担任访问研究员",
+            "logos": ["/assets/img/org_logo/oies.png"],
+            "country": "GB"
+          },
+                    {
+            "start": "2026.01",
+            "end": "2039.12",
+            "type": "intlorg",
+            "title": "创立3H实验室：回望历史/对冲现在/展望未来",
+            "logos": [""],
+            "country": "GB"
+          },
+          {
+            "start": "2026.01",
+            "end": "2026.11",
+            "type": "study",
+            "title": "开启法国工程师商学院MBA课程学习",
+            "logos": ["/assets/img/org_logo/cdi.png"],
+            "country": "FR"
+          },
+                              {
+            "start": "2024.05",
+            "end": "2025.09",
+            "type": "intlorg",
+            "title": "担任联合国欧洲经济委员会氢能工作组专家",
+            "logos": ["/assets/img/org_logo/unece2.jpg"],
+            "country": "CH"
+          },
+                    {
+            "start": "2023.01",
+            "end": "2024.05",
+            "type": "intlorg",
+            "title": "担任瑞士圣加仑论坛学术评审",
+            "logos": ["/assets/img/org_logo/sgs.png"],
+            "country": "CH"
+          },
+          {
+            "start": "2026.01",
+            "end": "2028.04",
+            "type": "career",
+            "title": "担任德国贺利氏集团战略咨询顾问",
+            "logos": ["/assets/img/org_logo/heraeus.png"],
+            "country": "DE"
+          }
+        ],
+        "milestones": [
+          { "year": 2008, "title": "全球金融危机", "text": "对制造业、能源与全球化路径形成早期认知背景" },
+          { "year": 2009, "title": "北京交通大学入学", "text": "本科训练正式开启" },
+          { "year": 2013, "title": "语言强化与欧洲转场", "text": "为法德双学位和跨文化科研切换做准备" },
+          { "year": 2017, "title": "ETH / SNSF / PSI 汇合", "text": "博士阶段与大设施科研主线形成" },
+          { "year": 2020, "title": "COVID-19", "text": "显著改变国际科研协作、产业链与能源议题" },
+          { "year": 2021, "title": "加入科德宝集团", "text": "主线从博士研究转向工业研发与转化" },
+          { "year": 2022, "title": "俄乌战争", "text": "重塑欧洲能源安全、氢能与关键矿物议程" },
+          { "year": 2023, "title": "牛津能源研究所", "text": "访问研究与政策平台拓展" },
+          { "year": 2026, "title": "贺利氏集团", "text": "进入战略咨询与管理协同阶段" }
+        ]
+      },
+      "items": [
+        { "label": "创始人", "value": "Dr. Hong Xu" },
+        { "label": "博士", "value": "ETH Zurich" },
+        { "label": "科研资助", "value": "SNSF 支持研究" },
+        { "label": "路径", "value": "PEK → ZRH" }
+      ],
+      "highlights": [
+        "以 ETH Zurich Renewable Energy 博士训练作为科学方法、问题定义与系统整合能力的起点",
+        "以 SNSF 支持研究和 PSI 大设施工作构成科研可信度的重要背书",
+        "以 PEK → MUC → ZRH → Global 的路径串联起实验室训练、产业协作与国际流动性"
+      ]
+    },
+    "tech": {
+      "title": "关键技术",
+      "eyebrow": "PSI 研究亮点",
+      "headline": "Ultra-fast (0.1s) High-res (0.4μm) X-ray CT Technology",
+      "summary": "围绕超高速成像、诊断和科学突破建立这一页的旗舰技术叙事，突出与 Paul Scherrer Institute 相关的研究亮点。",
+      "tags": ["0.1s 时间分辨率", "0.4μm 空间分辨率", "PSI 成像", "研究亮点"],
+      "highlights": [
+        { "value": "0.1s", "title": "Ultra-fast", "text": "适用于动态工况下成像的超高时间分辨率。" },
+        { "value": "0.4μm", "title": "High-res", "text": "适用于结构与材料细节分析的高空间分辨率。" },
+        { "value": "PSI", "title": "Research Link", "text": "围绕 PSI 成像平台、燃料电池水管理诊断与 operando 表征建立技术可信度。" }
+      ]
+    },
+    "library": {
+      "title": "Library 资产",
+      "filters": {
+        "all": "全部",
+        "publications": "论文",
+        "patents": "专利"
+      },
+      "stats": [
+        { "value": "15+", "label": "论文", "text": "代表性科研产出和发表基础。" },
+        { "value": "500+", "label": "引用", "text": "体现跨主题的学术可见度。" },
+        { "value": "5", "label": "专利", "text": "体现科学到产业桥梁的知识产权资产。" }
+      ]
+    },
+    "honors": {
+      "title": "荣誉墙",
+      "items": [
+        { "code": "EU", "title": "EU EM Scholarship", "text": "体现欧洲学术认可和国际流动能力。" },
+        { "code": "SAN", "title": "Santander Scholarship", "text": "体现国际化发展与管理层面的认可。" },
+        { "code": "ECS", "title": "ECS Invited Talks", "text": "体现科学交流与学术影响力。" }
+      ]
+    }
+  },
+  "hedge": {
+    "nav": {
+      "hydrogen": "氢能战略",
+      "market": "市场研究",
+      "vc": "风险投资",
+      "ai": "AI 效率",
+      "transfer": "技术转移"
+    },
+    "hero": {
+      "eyebrow": "HEDGE | 涵通",
+      "title": "战略、价值管理与产业转化",
+      "summary": "这一页围绕氢能战略、关键矿物、市场 intelligence、VC 逻辑、AI 效率和跨国技术转移，组织 3H Lab 面向产业与资本的当前价值层。"
+    },
+    "sections": [
+      {
+        "code": "01",
+        "anchor": "hedge-hydrogen",
+        "title": "Hydrogen Strategy",
+        "text": "聚焦战略路线图、LCOH 分析和工业转化路径。",
+        "meta": "当前重点",
+        "detail": "作为 3H Lab 当下价值层的中心，连接技术、资本与基础设施部署。",
+        "points": [
+          "围绕氢能采用路径的战略路线图设计",
+          "把 LCOH 分析作为决策和转化工具",
+          "从技术到实施的工业转化路径"
+        ]
+      },
+      {
+        "code": "02",
+        "anchor": "hedge-market",
+        "title": "Market Intelligence",
+        "text": "围绕 A 股和美股能源公司的研究逻辑，以及深科技估值方法。",
+        "meta": "价值分析",
+        "detail": "把技术理解转化为市场判断、公司比较与行业趋势识别。",
+        "points": [
+          "A 股与美股能源标的研究逻辑",
+          "基于技术和产业信号的深科技估值",
+          "把科研理解转化为市场分析"
+        ]
+      },
+      {
+        "code": "03",
+        "anchor": "hedge-vc",
+        "title": "Venture Capital",
+        "text": "面向能源与材料领域，从 Seed 到 Series A 的投资研究框架。",
+        "meta": "投资视角",
+        "detail": "识别早期技术从实验室走向产业化时最关键的价值节点。",
+        "points": [
+          "面向能源与材料的项目筛选框架",
+          "从 Seed 到 Series A 的阶段化视角",
+          "连接技术新颖性与可投资性"
+        ]
+      },
+      {
+        "code": "04",
+        "anchor": "hedge-ai",
+        "title": "AI Efficiency",
+        "text": "围绕 Hybrid energy systems 的 AI 驱动优化模型与效率提升。",
+        "meta": "AI 层",
+        "detail": "把 AI 转化为知识压缩、参数优化与决策支持的系统级工具。",
+        "points": [
+          "面向 Hybrid energy systems 的优化模型",
+          "通过 AI 驱动实现系统级效率提升",
+          "连接工程建模与运营管理"
+        ]
+      },
+      {
+        "code": "05",
+        "anchor": "hedge-transfer",
+        "title": "Tech Transfer",
+        "text": "面向 Swiss-Japan 项目管理，以及 Toyota、Infineon、Freudenberg 等合作。",
+        "meta": "技术转移",
+        "detail": "把研究价值转成跨组织协调、培训与交付能力。",
+        "points": [
+          "Swiss-Japan 项目管理经验",
+          "与 Toyota、Infineon、Freudenberg 的合作路径",
+          "把科研证明转成跨组织交付能力"
+        ]
+      }
+    ]
+  },
+  "horizon": {
+    "nav": {
+      "diplomacy": "气候外交",
+      "thinktank": "智库平台",
+      "sustainability": "可持续战略",
+      "future": "未来路径"
+    },
+    "hero": {
+      "eyebrow": "HORIZON | 鸿图",
+      "title": "全球影响、气候外交与未来系统",
+      "summary": "这一页承接实验室的未来层：外交、智库、可持续战略，以及从 Hydrogen 走向 Hybrid Systems 的系统性转变。"
+    },
+    "sections": [
+      {
+        "code": "01",
+        "anchor": "horizon-diplomacy",
+        "title": "Climate Diplomacy",
+        "text": "UN Bonn Climate Change Conference 主持经验，以及 UNECE Hydrogen Working Group 相关记录。",
+        "meta": "全球治理",
+        "detail": "在清洁能源与转型议题中连接技术证据、多边治理与外交对话。",
+        "points": [
+          "UN Bonn Climate Change Conference 主持经历",
+          "UNECE Hydrogen Working Group 的参与记录",
+          "把技术证据转成外交语境中的讨论能力"
+        ]
+      },
+      {
+        "code": "02",
+        "anchor": "horizon-thinktank",
+        "title": "Think Tank",
+        "text": "Oxford Institute for Energy Studies、St. Gallen Symposium 等平台上的思考与参与。",
+        "meta": "机构影响",
+        "detail": "把技术内容转译为面向机构、政策与全球平台的战略叙事。",
+        "points": [
+          "Oxford Institute for Energy Studies 的访问研究者定位",
+          "St. Gallen Symposium 等平台上的全球对话经验",
+          "把技术内容延伸为机构叙事和影响力"
+        ]
+      },
+      {
+        "code": "03",
+        "anchor": "horizon-sustainability",
+        "title": "Sustainability",
+        "text": "围绕 ESG 策略和 Green Transition 管理，融入 Cambridge Judge Business School 的视角。",
+        "meta": "管理视角",
+        "detail": "为可持续转型补上治理、商业与管理层视角。",
+        "points": [
+          "超越合规语言的 ESG 战略框架",
+          "将 Green Transition 视为管理与治理能力",
+          "融入 Cambridge Judge 的管理洞察"
+        ]
+      },
+      {
+        "code": "04",
+        "anchor": "horizon-future",
+        "title": "Future Path",
+        "text": "从 Hydrogen 走向更广义的 Hybrid Systems 生态。",
+        "meta": "未来方向",
+        "detail": "从单一能源载体走向混合系统、智能基础设施与跨域协同。",
+        "points": [
+          "从 Hydrogen 单点叙事走向 Hybrid Systems",
+          "从单一技术走向系统整合与生态构建",
+          "以韧性、效率和影响力为未来定位"
+        ]
+      }
+    ]
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "关于实验室",
+      "title": "一个连接科学、产业与政策的研究实践界面",
+      "summary": "这一页不是简历堆叠，而是把一条横跨科学、产业与政策的平台型路径转译成一种工作方法：跨学科、跨机构、跨语境。"
+    },
+    "intro": {
+      "title": "流动中的方法论",
+      "body": "徐泓长期在清洁能源、工业转化与国际政策之间穿梭：从 ETH Zurich 的可再生能源博士训练，到 PSI、European XFEL、IPP 等科研设施，再到 Toyota、Freudenberg、Infineon 等产业合作，以及 UNECE、UNFCCC、OIES、Salzburg Global、St. Gallen Symposium 等多边与智库平台。3H Lab 不是简历档案，而是一个可阅读、可协作、可继续扩展的知识界面。"
+    },
+    "chapters": {
+      "title": "四个章节",
+      "items": [
+        { "title": "科学训练", "text": "ETH Zurich、LMU、TUM、PSI、European XFEL 与 IPP 共同构成深科技根基，研究对象贯穿能源材料、成像诊断与系统机理。" },
+        { "title": "产业转化", "text": "与 Toyota、Freudenberg、Infineon 以及中法合作项目的协作，把实验室洞察带入工业语境与工程场景。" },
+        { "title": "全球政策", "text": "工作逐渐延伸到 UNECE、UNFCCC、OIES、St. Gallen Symposium 与 Salzburg Global 等国际平台。" },
+        { "title": "数字可持续", "text": "下一层将继续连接知识图谱、AI 工作流、产业 intelligence 与韧性基础设施。" }
+      ]
+    },
+    "metrics": {
+      "title": "关键标记",
+      "items": [
+        { "value": "15+", "label": "论文", "text": "围绕能源材料、成像与系统转型的持续产出。" },
+        { "value": "5", "label": "专利", "text": "从实验室原理到工程化转化的知识产权成果。" },
+        { "value": "48h", "label": "连续攻关", "text": "高强度科研实验与问题求解节奏。" },
+        { "value": "Global", "label": "平台", "text": "国际演讲、论坛主持与政策参与网络。" }
+      ]
+    },
+    "timeline": {
+      "title": "路径节点",
+      "items": [
+        { "year": "MSc", "title": "LMU / TUM", "text": "材料科学联合培养，建立从微观结构到工程应用的跨学科底座。" },
+        { "year": "PhD", "title": "ETH Zurich", "text": "可再生能源博士研究，形成系统性问题定义与实验框架。" },
+        { "year": "Research", "title": "PSI / XFEL / IPP", "text": "进入科研大设施与先进成像平台，形成深科技证明能力。" },
+        { "year": "Industry", "title": "Toyota / Freudenberg / Infineon", "text": "把研究成果带入产业合作、项目管理与技术转移。" },
+        { "year": "Policy", "title": "UNECE / UNFCCC / OIES", "text": "从系统工程走向全球对话、政策研究与机构平台。" }
+      ]
+    },
+    "cta": {
+      "eyebrow": "开放材料",
+      "title": "从公开知识层进入更深的研究与协作层",
+      "summary": "这一页把方法、轨迹与工作版图先整理清楚，方便继续进入论文、项目、演讲资料与合作接口。"
+    }
+  },
+  "tracks": {
+    "hero": {
+      "eyebrow": "研究方向",
+      "title": "六条主线组织 3H Lab 的知识结构",
+      "summary": "这些方向把项目、笔记、资源与合作关系连接成一个可以持续扩展的知识网络。"
+    },
+    "relatedLabel": "关联视角",
+    "map": {
+      "title": "方向关系图",
+      "summary": "这些方向并不是独立栏目，而是在材料、系统、政策与数字基础设施之间彼此交叉。"
+    }
+  },
+  "experiments": {
+    "hero": {
+      "eyebrow": "实验与项目",
+      "title": "项目、原型与工作系统",
+      "summary": "这里承载案例、实验、技术转化路径，以及未来可以逐步公开的工作方法。"
+    }
+  },
+  "notes": {
+    "hero": {
+      "eyebrow": "研究笔记",
+      "title": "观察、备忘与阶段性思考",
+      "summary": "一个把研究细节、产业判断与方法反思连接起来的公开写作层。"
+    }
+  },
+  "library": {
+    "hero": {
+      "eyebrow": "资源库",
+      "title": "现在公开，未来分层",
+      "summary": "这里汇集代表性论文、简介资料、合作简报与方法材料，公开层与受控层将逐步分开管理。"
+    }
+  },
+  "talks": {
+    "hero": {
+      "eyebrow": "论坛与演讲",
+      "title": "论坛、主持与全球对话",
+      "summary": "这一页用于组织公开演讲、主持环节、论坛参与与未来活动档案。"
+    }
+  },
+  "access": {
+    "hero": {
+      "eyebrow": "访问入口",
+      "title": "进入私密资源与 dashboard 的受控入口",
+      "summary": "这一层用于进入合作资料、定向简报和 dashboard 视图，未来会继续接入 Google Sheet 作为轻量后台。"
+    },
+    "info": {
+      "title": "这一层的用途",
+      "summary": "访问层适合承载合作资料、定向简报和 dashboard 界面。",
+      "items": [
+        "私密简报下载",
+        "合作方 dashboard 视图",
+        "定向资料包",
+        "未来 Google Sheet 驱动同步"
+      ]
+    },
+    "note": {
+      "eyebrow": "预览模式",
+      "text": "当前登录仅用于演示前端流程。"
+    },
+    "form": {
+      "username": "用户名",
+      "password": "密码",
+      "submit": "预览登录",
+      "hint": "这一版前端预览中，输入任意非空用户名即可进入。",
+      "success": "预览会话已创建，正在跳转到 dashboard..."
+    }
+  },
+  "dashboard": {
+    "hero": {
+      "eyebrow": "Dashboard",
+      "title": "一个克制、清晰的受控工作界面",
+      "summary": "这个页面用于预览如何组织更新、下载资源和访问范围，而不暴露敏感信息。"
+    },
+    "previewRole": "预览访问",
+    "actions": {
+      "signOut": "退出"
+    },
+    "sections": {
+      "updates": "最新更新",
+      "files": "文件与资源",
+      "profile": "账户概览",
+      "activity": "活动与实现说明"
+    }
+  },
+  "publications": {
+    "hero": {
+      "eyebrow": "出版物",
+      "title": "论文与出版物",
+      "summary": "系统整理学术论文、政策研究、专利、技术报告、行业研究、数据集、教学工作与会议成果。"
+    },
+    "searchLabel": "搜索",
+    "searchPlaceholder": "按关键词搜索",
+    "sortLabel": "排序方式",
+    "sortDateDesc": "发布日期",
+    "sortDateAsc": "最早优先",
+    "sortTitleAsc": "标题 A-Z",
+    "resultsLabel": "条结果",
+    "filterTitle": "关键词",
+    "policyTitle": "关键词",
+    "typeTitle": "内容类型",
+    "readMore": "阅读更多",
+    "openLink": "链接"
+  },
+  "news": {
+    "hero": {
+      "eyebrow": "新闻动态",
+      "title": "新闻与动态",
+      "summary": "这一页用于按类别查看研究动态、行业观察、机构参与与阶段性更新。"
+    },
+    "allTab": "全部",
+    "resultsLabel": "条新闻",
+    "readMore": "阅读更多",
+    "empty": "这个分类下暂时还没有内容。"
+  },
+  "search": {
+    "hero": {
+      "eyebrow": "全站搜索",
+      "title": "全站搜索",
+      "summary": "在项目、笔记、出版物、新闻、演讲与核心专题页面之间进行统一检索。"
+    },
+    "searchLabel": "全站搜索",
+    "searchPlaceholder": "输入关键词，例如 Hydrogen、PSI、政策、AI",
+    "allTab": "全部",
+    "resultsLabel": "条结果",
+    "empty": "暂时没有匹配结果。",
+    "types": {
+      "about": "关于",
+      "team": "团队",
+      "history": "History",
+      "hedge": "Hedge",
+      "horizon": "Horizon",
+      "track": "方向",
+      "experiment": "项目",
+      "note": "笔记",
+      "library": "资源",
+      "talk": "演讲",
+      "news": "新闻",
+      "publication": "出版物"
+    }
+  },
+  "footer": {
+    "cta": {
+      "eyebrow": "3H Lab",
+      "title": "过去的根基，当下的战略，未来的鸿图。",
+      "summary": "一个把科学根基、战略价值和未来影响统一起来的结构化框架。"
+    },
+    "meta": {
+      "description": "3H Lab 连接科学基础、价值管理和全球未来系统思维。",
+      "location": "PEK → ZRH → Global"
+    },
+    "contact": {
+      "title": "联系我",
+      "summary": "围绕能源转型、材料、产业与政策的合作入口",
+      "role": "Founder · 3H Lab",
+      "email": "h.xu at tum.de",
+      "linkedin": "LinkedIn",
+      "access": "私密访问申请",
+      "backTitle": "联系与协作",
+      "backText": "如果你关注能源转型、关键矿物、AI 与产业战略，欢迎通过邮件或社交平台联系我，用于研究对接、演讲邀请或合作讨论。",
+      "flipHint": "点击翻面",
+      "flipBack": "再次点击返回"
+    },
+    "bottom": ""
+  }
+}

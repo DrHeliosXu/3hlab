@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Search | 3H Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/layout.css" />
+    <link rel="stylesheet" href="/assets/css/components.css" />
+    <link rel="stylesheet" href="/assets/css/pages.css" />
+  </head>
+  <body data-page="search">
+    <div class="site-shell">
+      <header data-site-header></header>
+      <main>
+        <section class="page-hero container reveal">
+          <p class="eyebrow" data-i18n="search.hero.eyebrow"></p>
+          <div class="page-hero__split">
+            <h1 data-i18n="search.hero.title"></h1>
+            <p class="page-hero__lede" data-i18n="search.hero.summary"></p>
+          </div>
+        </section>
+
+        <section class="section container reveal">
+          <div class="search-page" data-render="search-page"></div>
+        </section>
+      </main>
+      <footer data-site-footer></footer>
+    </div>
+    <script type="module" src="/assets/js/app.js"></script>
+  </body>
+</html>

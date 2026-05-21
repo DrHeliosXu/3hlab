@@ -1,0 +1,97 @@
+[
+  {
+    "id": "psi-fuel-cell-imaging",
+    "category": {
+      "en": "Flagship Project",
+      "zh": "旗舰项目"
+    },
+    "title": {
+      "en": "Operando Fuel Cell Imaging at PSI",
+      "zh": "PSI 原位燃料电池成像"
+    },
+    "excerpt": {
+      "en": "A flagship imaging program built around ultra-fast X-ray CT to resolve water transport, local flooding, and transient transport paths inside PEM fuel cells.",
+      "zh": "围绕超高速 X-ray CT 建立的旗舰成像项目，用于解析 PEM 燃料电池中的水传输、局部淹没与瞬态传输路径。"
+    },
+    "tags": {
+      "en": ["PSI", "Operando CT", "Fuel Cells"],
+      "zh": ["PSI", "原位 CT", "燃料电池"]
+    }
+  },
+  {
+    "id": "toyota-tech-transfer",
+    "category": {
+      "en": "Industrial Translation",
+      "zh": "产业转化"
+    },
+    "title": {
+      "en": "Fuel Cell Imaging Transfer to Toyota",
+      "zh": "燃料电池成像向 Toyota 的技术转移"
+    },
+    "excerpt": {
+      "en": "A cross-border translation path turning advanced imaging know-how into industrial diagnostics, project coordination, and engineering communication with Toyota Japan.",
+      "zh": "一条跨国技术转移路径，把先进成像能力转化为面向 Toyota Japan 的工业诊断、项目协同与工程沟通能力。"
+    },
+    "tags": {
+      "en": ["Toyota", "Tech Transfer", "Diagnostics"],
+      "zh": ["Toyota", "技术转移", "诊断"]
+    }
+  },
+  {
+    "id": "sino-french-water-program",
+    "category": {
+      "en": "Training Program",
+      "zh": "培训项目"
+    },
+    "title": {
+      "en": "Sino-French Water Conservancy Training Bridge",
+      "zh": "中法水利技术培训桥接项目"
+    },
+    "excerpt": {
+      "en": "A practice-oriented program linking ENPC Paris and HRWC Tianjin, focused on technical training, engineering communication, and institutional coordination.",
+      "zh": "一个连接 ENPC Paris 与 HRWC Tianjin 的实践型项目，聚焦技术培训、工程沟通与机构协作。"
+    },
+    "tags": {
+      "en": ["ENPC", "HRWC", "Training"],
+      "zh": ["ENPC", "HRWC", "培训"]
+    }
+  },
+  {
+    "id": "hydrogen-intelligence-engine",
+    "category": {
+      "en": "Strategy System",
+      "zh": "战略系统"
+    },
+    "title": {
+      "en": "Hydrogen & Critical Minerals Intelligence Engine",
+      "zh": "氢能与关键矿物情报引擎"
+    },
+    "excerpt": {
+      "en": "A strategy-facing workstream that connects LCOH, hydrogen deployment logic, critical minerals, and industrial competitiveness into a common decision framework.",
+      "zh": "一个面向战略判断的工作系统，把 LCOH、氢能部署逻辑、关键矿物与产业竞争力组织进统一的决策框架。"
+    },
+    "tags": {
+      "en": ["Hydrogen", "Critical Minerals", "Strategy"],
+      "zh": ["氢能", "关键矿物", "战略"]
+    }
+  },
+  {
+    "id": "energy-knowledge-graph",
+    "category": {
+      "en": "AI Prototype",
+      "zh": "AI 原型"
+    },
+    "title": {
+      "en": "Energy Knowledge Graph Interface",
+      "zh": "能源知识图谱界面"
+    },
+    "excerpt": {
+      "en": "A digital layer for joining materials, policy, market intelligence, and transition evidence into an AI-native interface for synthesis and retrieval.",
+      "zh": "一个把材料、政策、市场 intelligence 与转型证据连接起来的数字界面，用于构建 AI 原生的综合与检索能力。"
+    },
+    "tags": {
+      "en": ["Knowledge Graph", "AI", "Interface"],
+      "zh": ["知识图谱", "AI", "界面"]
+    }
+  }
+]

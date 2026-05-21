@@ -1,0 +1,110 @@
+[
+  {
+    "id": "news-001",
+    "date": "2025-11-18",
+    "source": "UN",
+    "category": {
+      "en": "Climate Diplomacy",
+      "zh": "气候外交"
+    },
+    "title": {
+      "en": "Chairing a session at the UNFCCC Bonn Climate Conference",
+      "zh": "在 UNFCCC 波恩气候大会主持专题环节"
+    },
+    "summary": {
+      "en": "The session brought together science, industry, and policy perspectives on hydrogen, resilience, and the clean energy transition.",
+      "zh": "围绕氢能、产业韧性与清洁能源转型，组织了一场连接科学、产业与政策视角的专题讨论。"
+    },
+    "slug": "#"
+  },
+  {
+    "id": "news-002",
+    "date": "2025-10-04",
+    "source": "CH",
+    "category": {
+      "en": "Global Forum",
+      "zh": "全球论坛"
+    },
+    "title": {
+      "en": "Joining Salzburg Global and next-generation leadership dialogue",
+      "zh": "参与 Salzburg Global 与下一代全球领导力对话"
+    },
+    "summary": {
+      "en": "The dialogue expanded the lab's international network around energy transition, institutional resilience, and cross-sector collaboration.",
+      "zh": "这一平台进一步拓展了围绕能源转型、制度韧性与跨界协作的国际网络。"
+    },
+    "slug": "#"
+  },
+  {
+    "id": "news-003",
+    "date": "2025-06-21",
+    "source": "DE",
+    "category": {
+      "en": "Academic Event",
+      "zh": "学术活动"
+    },
+    "title": {
+      "en": "Speaking at TUM ENTRA Spring Symposium on energy materials frontiers",
+      "zh": "在 TUM ENTRA Spring Symposium 分享能源材料前沿"
+    },
+    "summary": {
+      "en": "The talk connected operando diagnostics, materials science, and clean energy deployment into a single research narrative.",
+      "zh": "演讲把 operando 诊断、材料科学与清洁能源部署组织进同一条研究叙事。"
+    },
+    "slug": "#"
+  },
+  {
+    "id": "news-004",
+    "date": "2025-05-22",
+    "source": "US",
+    "category": {
+      "en": "Invited Talk",
+      "zh": "邀请报告"
+    },
+    "title": {
+      "en": "Delivering invited talks at ECS in Atlanta",
+      "zh": "在美国亚特兰大 ECS 会议进行邀请报告"
+    },
+    "summary": {
+      "en": "The presentation focused on high-speed imaging, electrochemical systems, and how diagnostic evidence changes engineering decisions.",
+      "zh": "报告聚焦高速成像、电化学系统以及诊断证据如何改变工程判断。"
+    },
+    "slug": "#"
+  },
+  {
+    "id": "news-005",
+    "date": "2025-03-12",
+    "source": "UN",
+    "category": {
+      "en": "Policy Platform",
+      "zh": "政策平台"
+    },
+    "title": {
+      "en": "Participating in UNECE hydrogen working-group dialogue",
+      "zh": "参与 UNECE 氢能工作组相关对话"
+    },
+    "summary": {
+      "en": "The work extended from technical systems into standards, governance, and multilateral policy coordination.",
+      "zh": "工作重心从技术系统进一步延伸到标准、治理与多边政策协同。"
+    },
+    "slug": "#"
+  },
+  {
+    "id": "news-006",
+    "date": "2024-11-08",
+    "source": "UK",
+    "category": {
+      "en": "Think Tank",
+      "zh": "智库平台"
+    },
+    "title": {
+      "en": "Expanding research links with OIES and European policy circles",
+      "zh": "与 OIES 及欧洲政策圈拓展研究联系"
+    },
+    "summary": {
+      "en": "The effort strengthened the bridge between energy research, industrial transition, and long-horizon policy thinking.",
+      "zh": "这一合作进一步强化了能源研究、产业转型与长期政策思考之间的桥梁。"
+    },
+    "slug": "#"
+  }
+]

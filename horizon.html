@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HORIZON | 3H Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/layout.css" />
+    <link rel="stylesheet" href="/assets/css/components.css" />
+    <link rel="stylesheet" href="/assets/css/pages.css" />
+  </head>
+  <body data-page="horizon">
+    <div class="site-shell">
+      <header data-site-header></header>
+      <main>
+        <section class="page-hero page-hero--about page-hero--horizon reveal">
+          <div class="page-hero--about__media" aria-hidden="true">
+            <div class="page-hero--about__orb page-hero--horizon__orb"></div>
+            <div class="page-hero--about__grid"></div>
+            <div class="page-hero--horizon__arc"></div>
+          </div>
+          <div class="container">
+            <p class="eyebrow" data-i18n="horizon.hero.eyebrow"></p>
+            <div class="page-hero__split">
+              <h1 data-i18n="horizon.hero.title"></h1>
+              <p class="page-hero__lede" data-i18n="horizon.hero.summary"></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--compact container reveal">
+          <nav class="page-subnav" aria-label="Horizon sections">
+            <a href="#horizon-diplomacy" data-i18n="horizon.nav.diplomacy"></a>
+            <a href="#horizon-thinktank" data-i18n="horizon.nav.thinktank"></a>
+            <a href="#horizon-sustainability" data-i18n="horizon.nav.sustainability"></a>
+            <a href="#horizon-future" data-i18n="horizon.nav.future"></a>
+          </nav>
+        </section>
+
+        <section class="section container reveal">
+          <div class="track-essay" data-render="horizon-sections"></div>
+        </section>
+      </main>
+      <footer data-site-footer></footer>
+    </div>
+    <script type="module" src="/assets/js/app.js"></script>
+  </body>
+</html>

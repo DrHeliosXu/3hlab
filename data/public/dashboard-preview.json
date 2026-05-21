@@ -1,0 +1,86 @@
+{
+  "kpis": {
+    "en": [
+      { "label": "Accessible resources", "value": "08", "text": "Preview cards for controlled downloads and private references." },
+      { "label": "Latest updates", "value": "03", "text": "Recent internal notes or partner-facing summaries." },
+      { "label": "Open requests", "value": "02", "text": "Active collaboration requests awaiting review and response." },
+      { "label": "Last sync", "value": "JSON", "text": "Current data layer is served from static JSON and ready for future Sheet sync." }
+    ],
+    "zh": [
+      { "label": "可访问资源", "value": "08", "text": "用于受控下载和私密参考的预览卡片。" },
+      { "label": "最新更新", "value": "03", "text": "最近的内部笔记或合作摘要。" },
+      { "label": "开放请求", "value": "02", "text": "当前等待响应的合作与资料访问请求。" },
+      { "label": "最近同步", "value": "JSON", "text": "当前数据层来自静态 JSON，后续可平滑切换到 Google Sheet。" }
+    ],
+    "fr": [
+      { "label": "Ressources", "value": "08", "text": "Cartes d'aperçu pour téléchargements et références privées." },
+      { "label": "Mises à jour", "value": "03", "text": "Notes internes récentes ou synthèses partenaires." },
+      { "label": "Demandes", "value": "02", "text": "Compteur provisoire des demandes de collaboration." },
+      { "label": "Derniere synchro", "value": "JSON", "text": "Mode aperçu actuel. Remplacement futur par Google Sheet." }
+    ],
+    "de": [
+      { "label": "Ressourcen", "value": "08", "text": "Vorschaukarten fur Downloads und private Referenzen." },
+      { "label": "Updates", "value": "03", "text": "Aktuelle interne Notizen oder Partner-Zusammenfassungen." },
+      { "label": "Anfragen", "value": "02", "text": "Platzhalter fur laufende Kollaborationsanfragen." },
+      { "label": "Letzte Sync", "value": "JSON", "text": "Aktueller Vorschaumodus. Spater durch Google Sheet ersetzbar." }
+    ]
+  },
+  "files": {
+    "en": [
+      { "title": "Partner briefing deck", "description": "A controlled briefing pack for research collaborators and industrial partners.", "scope": "Partner", "action": "Download link" },
+      { "title": "Speaking material package", "description": "A compact package for moderators, hosts, and conference organizers.", "scope": "External", "action": "View package" }
+    ],
+    "zh": [
+      { "title": "合作方简报材料", "description": "面向研究合作伙伴与产业方的受控简报资料。", "scope": "合作方", "action": "下载链接" },
+      { "title": "演讲资料包", "description": "面向主持方、组织者与媒体沟通的精简资料包。", "scope": "外部", "action": "查看资料" }
+    ],
+    "fr": [
+      { "title": "Briefing partenaire", "description": "Espace réservé pour un téléchargement restreint.", "scope": "Partenaire", "action": "Lien" },
+      { "title": "Pack d'intervention", "description": "Paquet provisoire pour organisateurs d'événements.", "scope": "Externe", "action": "Voir" }
+    ],
+    "de": [
+      { "title": "Partner-Briefing", "description": "Platzhalter für einen beschränkten Downloadfluss.", "scope": "Partner", "action": "Link" },
+      { "title": "Vortragsunterlagen", "description": "Platzhalterpaket für Veranstalter.", "scope": "Extern", "action": "Ansehen" }
+    ]
+  },
+  "profile": {
+    "en": [
+      { "label": "User", "value": "__USERNAME__" },
+      { "label": "Role", "value": "Preview access" },
+      { "label": "Source", "value": "Static JSON" }
+    ],
+    "zh": [
+      { "label": "用户", "value": "__USERNAME__" },
+      { "label": "角色", "value": "预览访问" },
+      { "label": "数据源", "value": "静态 JSON" }
+    ],
+    "fr": [
+      { "label": "Utilisateur", "value": "__USERNAME__" },
+      { "label": "Role", "value": "Acces aperçu" },
+      { "label": "Source", "value": "JSON provisoire" }
+    ],
+    "de": [
+      { "label": "Nutzer", "value": "__USERNAME__" },
+      { "label": "Rolle", "value": "Vorschauzugang" },
+      { "label": "Quelle", "value": "Platzhalter-JSON" }
+    ]
+  },
+  "activity": {
+    "en": [
+      { "title": "Data mode reserved for Google Sheet", "text": "The renderer already separates content from layout, so the endpoint can be swapped later." },
+      { "title": "Private file flow is staged", "text": "Current buttons define the controlled-download path and can later connect to a signed access API." }
+    ],
+    "zh": [
+      { "title": "数据模式已为 Google Sheet 预留", "text": "当前渲染层已经把内容和布局分离，后续可直接切换接口。" },
+      { "title": "私密文件流程已预留", "text": "当前按钮已经定义受控下载路径，后续可直接接入签名访问接口。" }
+    ],
+    "fr": [
+      { "title": "Mode de données réservé à Google Sheet", "text": "Le rendu sépare déjà contenu et mise en page pour un futur remplacement." },
+      { "title": "Flux privé encore simulé", "text": "Les boutons sont provisoires jusqu'à l'API d'accès contrôlé." }
+    ],
+    "de": [
+      { "title": "Datenmodus für Google Sheet reserviert", "text": "Rendering trennt bereits Inhalt und Layout für einen späteren Austausch." },
+      { "title": "Privater Dateifluss noch simuliert", "text": "Buttons bleiben Platzhalter bis zur kontrollierten API." }
+    ]
+  }
+}

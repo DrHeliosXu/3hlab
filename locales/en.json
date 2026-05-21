@@ -1,0 +1,651 @@
+{
+  "nav": {
+    "history": "HISTORY",
+    "hedge": "HEDGE",
+    "horizon": "HORIZON",
+    "about": "About",
+    "team": "Team",
+    "library": "Library",
+    "talks": "Talks",
+    "news": "News",
+    "publications": "Publications",
+    "search": "Search",
+    "access": "Access"
+  },
+  "team": {
+    "hero": {
+      "eyebrow": "Our team",
+      "title": "3H Lab Team",
+      "summary": "A human-led, AI-assisted lab structure for research, infrastructure, coordination, review, and public communication."
+    }
+  },
+  "common": {
+    "actions": {
+      "exploreTracks": "Explore tracks",
+      "viewExperiments": "View experiments",
+      "requestAccess": "Request access",
+      "learnMore": "Learn more",
+      "openLibrary": "Open library"
+    }
+  },
+  "home": {
+    "hero": {
+      "panelLabel": "3H Concept",
+      "slides": [
+        {
+          "eyebrow": "3H Lab",
+          "title": "HISTORY. Scientific foundation with deep-tech credibility.",
+          "summary": "Built on ETH Zurich research, SNSF-backed work, and ultra-fast high-resolution X-ray CT at PSI.",
+          "panelTitle": "HISTORY | Scientific Foundation",
+          "panelText": "A page for the founder journey, core imaging technology, publications, patents, and honors.",
+          "panelButtonLabel": "Open HISTORY",
+          "panelHref": "/history.html",
+          "primaryHref": "/history.html",
+          "tags": ["ETH Zurich", "PSI", "0.1s / 0.4μm"]
+        },
+        {
+          "eyebrow": "3H Lab",
+          "title": "HEDGE. Strategy, value management, and industrial translation.",
+          "summary": "Hydrogen strategy, LCOH, market intelligence, venture logic, AI efficiency, and Swiss-Japan transfer.",
+          "panelTitle": "HEDGE | Strategy and Value",
+          "panelText": "A page for current work: hydrogen, finance, venture, AI efficiency, and technology transfer.",
+          "panelButtonLabel": "Open HEDGE",
+          "panelHref": "/hedge.html",
+          "primaryHref": "/hedge.html",
+          "tags": ["Hydrogen", "LCOH", "Tech Transfer"]
+        },
+        {
+          "eyebrow": "3H Lab",
+          "title": "HORIZON. Global influence and future ecosystems.",
+          "summary": "Climate diplomacy, think tank engagement, ESG strategy, and the path from hydrogen to hybrid systems.",
+          "panelTitle": "HORIZON | Global Influence",
+          "panelText": "A page for diplomacy, institutions, sustainability strategy, and future system thinking.",
+          "panelButtonLabel": "Open HORIZON",
+          "panelHref": "/horizon.html",
+          "primaryHref": "/horizon.html",
+          "tags": ["UN Bonn", "UNECE", "Hybrid Systems"]
+        }
+      ]
+    },
+    "focus": {
+      "title": "The 3H Concept",
+      "summary": "3H Lab is organized as a directional framework rather than a conventional personal website. HISTORY grounds credibility, HEDGE explains current strategic value, and HORIZON frames future influence.",
+      "items": [
+        { "number": "01", "symbol": "Hs", "title": "History", "text": "The scientific foundation that anchors the lab's credibility." },
+        { "number": "02", "symbol": "Hg", "title": "Hedge", "text": "The present layer of strategy, value logic, and industrial translation." },
+        { "number": "03", "symbol": "Hr", "title": "Horizon", "text": "The future-facing field of diplomacy, systems, and global influence." }
+      ]
+    },
+    "framework": {
+      "items": [
+        {
+          "title": "HISTORY",
+          "text": "Scientific foundation, deep-tech proof, publications, patents, and honors.",
+          "href": "/history.html"
+        },
+        {
+          "title": "HEDGE",
+          "text": "Hydrogen strategy, value creation, market intelligence, venture logic, AI efficiency, and tech transfer.",
+          "href": "/hedge.html"
+        },
+        {
+          "title": "HORIZON",
+          "text": "Global influence, climate diplomacy, think tank engagement, sustainability, and future ecosystem thinking.",
+          "href": "/horizon.html"
+        }
+      ]
+    },
+    "tracks": {
+      "title": "3H Architecture"
+    },
+    "spotlight": {
+      "title": "Current strategic focus",
+      "eyebrow": "Six priorities",
+      "summary": "The current strategic layer is organized into six connected themes across resources, industrial systems, and emerging intelligence.",
+      "detailLabel": "Future significance",
+      "items": [
+        { "key": "renewable", "title": "Renewable Energy", "detail": "Renewable energy remains the foundational layer of future energy systems, shaping not only decarbonization speed but also storage, hydrogen, and cross-regional coupling." },
+        { "key": "critical", "title": "Critical Minerals", "detail": "Critical minerals define the upstream constraints of the next industrial transition, making resource security, substitution, and supply-chain resilience strategic capabilities." },
+        { "key": "circular", "title": "Circular Economy", "detail": "The circular economy is becoming a new competitive logic driven by cost, efficiency, and regulation, with long-term consequences for materials, manufacturing, and urban systems." },
+        { "key": "embodied", "title": "Embodied Intelligence", "detail": "Embodied intelligence signals the move of AI from information processing into real-world execution, reshaping robotics, manufacturing systems, services, and industrial automation." },
+        { "key": "genai", "title": "GenAI", "detail": "The long-term significance of GenAI lies less in content generation than in becoming infrastructure for knowledge compression, decision support, and cross-domain coordination." },
+        { "key": "lowalt", "title": "Low-altitude Economy", "detail": "The low-altitude economy is stitching together transport, logistics, sensing, urban governance, and equipment manufacturing into a new ecosystem around near-ground airspace." }
+      ]
+    },
+    "pathway": {
+      "title": "Foundational route",
+      "summary": "This is less a resume line than a flight map of formation. Each airport code marks a shift in language, method, and intellectual environment.",
+      "nodes": [
+        { "code": "PEK", "city": "", "country": "中国", "greeting": "NǐHǎo<br>Beijing", "note": "The starting point, where discipline, stamina, and an early engineering instinct first took shape." },
+        { "code": "CDG", "city": "", "country": "法国", "greeting": "Bonjour<br>Paris", "note": "The first real entry into a European setting, where the horizon turned from local to cross-cultural." },
+        { "code": "HAM", "city": "", "country": "德国", "greeting": "MoinMoin<br>Hamburg", "note": "A northern industrial lens that sharpened the feel for systems, manufacturing, and scale." },
+        { "code": "MUC", "city": "", "country": "德国", "greeting": "Servus<br>Munich", "note": "Materials science and engineering training deepened into a more rigorous technical foundation." },
+        { "code": "ZRH", "city": "", "country": "瑞士", "greeting": "Grüezi<br>Zurich", "note": "A phase of scientific consolidation, where method, experimentation, and credibility came together." },
+        { "code": "MUC", "city": "", "country": "德国", "greeting": "Servus<br>Munich", "note": "A return to applied and industrial thinking, bringing research closer to value translation." },
+        { "code": "LHR", "city": "", "country": "英国", "greeting": "Hello<br>London", "note": "Think tanks, policy, and global dialogue entered the frame, widening the scale of the work." },
+        { "code": "FRA", "city": "", "country": "德国", "greeting": "Ei Gude<br>Frankfurt", "note": "Finance, industry, and international coordination begin to intersect, making the strategic layer more explicit.", "highlight": true },
+        { "code": "CDG", "city": "", "country": "法国", "greeting": "Bonjour<br>Paris", "note": "Paris reappears as a collaborative loop, linking institutions, platforms, and a renewed European interface.", "highlight": true },
+        { "code": "TRN", "city": "", "country": "意大利", "greeting": "Ciao<br>Turin", "note": "Engineering application and industrial translation come closer together, turning Turin into the latest stop on the route.", "highlight": true }
+      ]
+    },
+    "collaboration": {
+      "title": "Research collaboration",
+      "eyebrow": "Scientific and institutional network",
+      "subtitle": "A matrix of outputs, assets, and partner visibility",
+      "summary": "This area brings together quantitative credibility, institutional associations, and the global operating footprint of 3H Lab.",
+      "stats": [
+        { "value": "15+", "label": "Publications", "text": "Research outputs with a strong citation base." },
+        { "value": "500+", "label": "Citations", "text": "A visible scientific footprint across domains." },
+        { "value": "5", "label": "Patents", "text": "Technical transfer reflected in authored IP." },
+        { "value": "SNSF", "label": "Funding", "text": "Swiss scientific support and research credibility." },
+        { "value": "EU", "label": "Scholarships", "text": "European academic distinction and mobility." },
+        { "value": "Global", "label": "Influence", "text": "Research, industry, and diplomacy connected." }
+      ],
+      "logos": ["ETH", "PSI", "TUM", "LMU", "SNSF", "UNECE"]
+    },
+    "news": {
+      "title": "Latest news"
+    },
+    "cta": {
+      "eyebrow": "3H Lab",
+      "title": "A structured interface for scientific proof, strategic value, and global influence",
+      "summary": "The site is now designed around a single logic: past foundation, present strategy, and future horizon."
+    }
+  },
+  "history": {
+    "nav": {
+      "founder": "Bio / Founder",
+      "tech": "Key Tech",
+      "library": "Library",
+      "honors": "Honors"
+    },
+    "hero": {
+      "eyebrow": "HISTORY",
+      "title": "Scientific foundation and technical credibility",
+      "summary": "This page concentrates the founder story, scientific proof, PSI imaging highlights, publication assets, patents, and honors."
+    },
+    "founder": {
+      "title": "Founder and path",
+      "summary": "A research-led foundation built from Beijing to Zurich, strengthened by ETH Zurich, SNSF-backed work, and high-end imaging research.",
+      "gantt": {
+        "ageLabel": "Age",
+        "legend": [
+          { "key": "family", "label": "Family & growth" },
+          { "key": "study", "label": "Study & training" },
+          { "key": "career", "label": "Research & industry" },
+          { "key": "milestone", "label": "Milestones" }
+        ],
+        "ageTicks": [10, 15, 20, 25, 30, 35],
+        "yearTicks": [2006, 2011, 2016, 2021, 2026, 2031],
+        "entries": [
+          {
+            "start": 10,
+            "end": 16,
+            "type": "family",
+            "range": "Age 10-16",
+            "title": "Happy education in hometown",
+            "subtitle": "Origin of method, curiosity, and self-drive"
+          },
+          {
+            "start": 16,
+            "end": 20,
+            "type": "study",
+            "range": "Age 16-20 (2009-2013)",
+            "title": "Beijing Jiaotong University",
+            "subtitle": "Engineering foundation and analytical training"
+          },
+          {
+            "start": 20,
+            "end": 21,
+            "type": "study",
+            "range": "Age 20-21",
+            "title": "Language immersion",
+            "subtitle": "English, French, and German"
+          },
+          {
+            "start": 21,
+            "end": 22,
+            "type": "study",
+            "range": "Age 21-22",
+            "title": "University of Rennes 1",
+            "subtitle": "European entry point and cross-cultural shift"
+          },
+          {
+            "start": 22,
+            "end": 23,
+            "type": "study",
+            "range": "Age 22-23",
+            "title": "Technical University of Munich",
+            "subtitle": "Deeper materials science and engineering training"
+          },
+          {
+            "start": 24,
+            "end": 28,
+            "type": "career",
+            "range": "Age 24-28 (2017-2021)",
+            "title": "ETH Zurich",
+            "subtitle": "PhD in Renewable Energy and scientific system building"
+          },
+          {
+            "start": 28,
+            "end": 32,
+            "type": "career",
+            "range": "Age 28-32 (2021-2025)",
+            "title": "Freudenberg Group",
+            "subtitle": "Industrial translation, technology management, and global collaboration"
+          },
+          {
+            "start": 33,
+            "end": 34,
+            "type": "career",
+            "range": "Age 33 (2026)",
+            "title": "CDI MBA and Heraeus Group",
+            "subtitle": "Management training and the next industrial platform"
+          }
+        ],
+        "milestones": [
+          { "year": 2009, "title": "Secondary school exam", "text": "First decisive turning point toward engineering" },
+          { "year": 2013, "title": "BJTU undergraduate entry", "text": "Formal start of engineering and materials training" },
+          { "year": 2017, "title": "Swiss Government Excellence Scholarship", "text": "Entry into the ETH Zurich PhD stage" },
+          { "year": 2021, "title": "Joined Freudenberg", "text": "Took deep-tech capabilities into industrial settings" },
+          { "year": 2026, "title": "CDI MBA and Heraeus", "text": "New stage of management and industrial coordination" }
+        ]
+      },
+      "items": [
+        { "label": "Founder", "value": "Dr. Hong Xu" },
+        { "label": "PhD", "value": "ETH Zurich" },
+        { "label": "Funding", "value": "SNSF-supported research" },
+        { "label": "Path", "value": "PEK → ZRH" }
+      ],
+      "highlights": [
+        "ETH Zurich PhD in Renewable Energy as the core scientific credential",
+        "Swiss National Science Foundation linked research support and credibility",
+        "A founder path that spans PEK, MUC, ZRH, and PSI-level scientific environments"
+      ]
+    },
+    "tech": {
+      "title": "Key technology",
+      "eyebrow": "PSI Research Highlight",
+      "headline": "Ultra-fast (0.1s) High-res (0.4μm) X-ray CT Technology",
+      "summary": "A flagship technical story around imaging, diagnostics, and the scientific edge developed through Paul Scherrer Institute related research.",
+      "tags": ["0.1s Temporal Resolution", "0.4μm Spatial Resolution", "PSI Imaging", "Research Highlight"],
+      "highlights": [
+        { "value": "0.1s", "title": "Ultra-fast", "text": "Temporal resolution designed for dynamic imaging under operational conditions." },
+        { "value": "0.4μm", "title": "High-res", "text": "Fine spatial resolution for detailed structural and material insight." },
+        { "value": "PSI", "title": "Research Link", "text": "Positioned as a Paul Scherrer Institute related research highlight." }
+      ]
+    },
+    "library": {
+      "title": "Library assets",
+      "filters": {
+        "all": "All",
+        "publications": "Publications",
+        "patents": "Patents"
+      },
+      "stats": [
+        { "value": "15+", "label": "Publications", "text": "A visible publication base with scientific depth." },
+        { "value": "500+", "label": "Citations", "text": "A strong citation footprint across outputs." },
+        { "value": "5", "label": "Patents", "text": "Authored patents supporting the scientific-to-industrial bridge." }
+      ]
+    },
+    "honors": {
+      "title": "Honors",
+      "items": [
+        { "code": "EU", "title": "EU EM Scholarship", "text": "European academic recognition and mobility support." },
+        { "code": "SAN", "title": "Santander Scholarship", "text": "Support for executive and international development." },
+        { "code": "ECS", "title": "ECS Invited Talks", "text": "Scientific recognition through invited presentation opportunities." }
+      ]
+    }
+  },
+  "hedge": {
+    "nav": {
+      "hydrogen": "Hydrogen Strategy",
+      "market": "Market Intelligence",
+      "vc": "Venture Capital",
+      "ai": "AI Efficiency",
+      "transfer": "Tech Transfer"
+    },
+    "hero": {
+      "eyebrow": "HEDGE",
+      "title": "Strategy, value management, and industrial translation",
+      "summary": "This page organizes current work around hydrogen strategy, market intelligence, venture logic, AI efficiency, and cross-border technology transfer."
+    },
+    "sections": [
+      {
+        "code": "01",
+        "anchor": "hedge-hydrogen",
+        "title": "Hydrogen Strategy",
+        "text": "Strategic roadmaps, LCOH analysis, and industrial translation paths for hydrogen-related systems.",
+        "meta": "Current focus",
+        "detail": "Positioned as the present strategic core of 3H Lab.",
+        "points": [
+          "Strategic roadmap design for hydrogen adoption pathways",
+          "LCOH analysis as a decision and translation tool",
+          "Industrial translation paths from technology to implementation"
+        ]
+      },
+      {
+        "code": "02",
+        "anchor": "hedge-market",
+        "title": "Market Intelligence",
+        "text": "Equity research logic for A-share and US energy names, with a deep-tech valuation mindset.",
+        "meta": "Value layer",
+        "detail": "Bridging technical understanding with financial interpretation.",
+        "points": [
+          "A-share and US energy stock observation logic",
+          "Deep-tech valuation using technical and industrial signals",
+          "Linking science understanding to market reading"
+        ]
+      },
+      {
+        "code": "03",
+        "anchor": "hedge-vc",
+        "title": "Venture Capital",
+        "text": "Investment research frameworks for Energy and Materials from Seed to Series A.",
+        "meta": "Investment lens",
+        "detail": "A strategic view on what makes frontier science fundable.",
+        "points": [
+          "Energy and Materials venture screening framework",
+          "Stage-aware thinking from Seed to Series A",
+          "A bridge from technical novelty to investability"
+        ]
+      },
+      {
+        "code": "04",
+        "anchor": "hedge-ai",
+        "title": "AI Efficiency",
+        "text": "AI-driven optimization models for hybrid energy systems and system-level operating efficiency.",
+        "meta": "AI layer",
+        "detail": "Turning algorithms into engineering and management leverage.",
+        "points": [
+          "Optimization models for hybrid energy systems",
+          "Efficiency gains through AI-assisted operation design",
+          "A practical layer between engineering and management"
+        ]
+      },
+      {
+        "code": "05",
+        "anchor": "hedge-transfer",
+        "title": "Tech Transfer",
+        "text": "Swiss-Japan project management and collaborations with Toyota, Infineon, and Freudenberg.",
+        "meta": "Translation",
+        "detail": "Where research value is converted into industrial coordination and delivery.",
+        "points": [
+          "Swiss-Japan project management experience",
+          "Collaboration pathways with Toyota, Infineon, and Freudenberg",
+          "Cross-border translation from research proof to industrial delivery"
+        ]
+      }
+    ]
+  },
+  "horizon": {
+    "nav": {
+      "diplomacy": "Climate Diplomacy",
+      "thinktank": "Think Tank",
+      "sustainability": "Sustainability",
+      "future": "Future Path"
+    },
+    "hero": {
+      "eyebrow": "HORIZON",
+      "title": "Global influence, diplomacy, and future systems",
+      "summary": "This page frames the future-facing layer of the lab through diplomacy, think tank engagement, ESG strategy, and the shift from hydrogen to hybrid systems."
+    },
+    "sections": [
+      {
+        "code": "01",
+        "anchor": "horizon-diplomacy",
+        "title": "Climate Diplomacy",
+        "text": "UN Bonn Climate Change Conference chairing experience and UNECE Hydrogen Working Group records.",
+        "meta": "Global governance",
+        "detail": "Technical and diplomatic engagement in transition discussions.",
+        "points": [
+          "Chairing record at the UN Bonn Climate Change Conference",
+          "UNECE Hydrogen Working Group engagement",
+          "Technical evidence translated into diplomatic context"
+        ]
+      },
+      {
+        "code": "02",
+        "anchor": "horizon-thinktank",
+        "title": "Think Tank",
+        "text": "Oxford Institute for Energy Studies and St. Gallen Symposium related thought leadership.",
+        "meta": "Institutional influence",
+        "detail": "A bridge between technical substance and strategic narrative.",
+        "points": [
+          "Oxford Institute for Energy Studies visiting researcher positioning",
+          "St. Gallen Symposium level global dialogue exposure",
+          "A think tank layer that extends technical depth into strategic discourse"
+        ]
+      },
+      {
+        "code": "03",
+        "anchor": "horizon-sustainability",
+        "title": "Sustainability",
+        "text": "ESG strategies and Green Transition management framed by Cambridge Judge Business School insight.",
+        "meta": "Management perspective",
+        "detail": "A governance and executive layer for sustainable transition.",
+        "points": [
+          "ESG strategy framing beyond compliance language",
+          "Green Transition management as an executive capability",
+          "Cambridge Judge insight folded into future positioning"
+        ]
+      },
+      {
+        "code": "04",
+        "anchor": "horizon-future",
+        "title": "Future Path",
+        "text": "Moving from Hydrogen toward a broader Hybrid Systems ecosystem.",
+        "meta": "Future direction",
+        "detail": "From a single energy vector to system integration thinking.",
+        "points": [
+          "A shift from hydrogen-only framing to hybrid systems",
+          "A move toward system integration and ecosystem design",
+          "Future positioning around resilience, efficiency, and influence"
+        ]
+      }
+    ]
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "About the Lab",
+      "title": "A research practice between science, industry, and policy",
+      "summary": "This page turns biography into method: interdisciplinary depth, institutional range, and a digital sustainability lens."
+    },
+    "intro": {
+      "title": "Biography in motion",
+      "body": "Hong Xu moves across clean energy research, industrial translation, and international policy dialogue. 3H Lab is not a CV archive, but a structured interface for knowledge and collaboration."
+    },
+    "chapters": {
+      "title": "Four chapters",
+      "items": [
+        { "title": "Scientific formation", "text": "ETH Zurich, LMU, TUM, PSI, European XFEL, and IPP shaped the lab's deep-tech foundation." },
+        { "title": "Industrial translation", "text": "Work with Toyota, Freudenberg, and Infineon links research to real industrial systems." },
+        { "title": "Global policy layer", "text": "The work extends from engineering into UNECE, UNFCCC, and wider transition dialogue." },
+        { "title": "Digital sustainability", "text": "The next layer connects knowledge graphs, AI workflows, and resilient infrastructure." }
+      ]
+    },
+    "metrics": {
+      "title": "Selected markers",
+      "items": [
+        { "value": "15", "label": "Papers", "text": "Publications and research highlights." },
+        { "value": "5", "label": "Patents", "text": "Technical and industrial translation assets." },
+        { "value": "48h", "label": "Campaigns", "text": "High-intensity research as an operating method." },
+        { "value": "Global", "label": "Forums", "text": "Invited talks, moderation, and policy participation." }
+      ]
+    },
+    "timeline": {
+      "title": "Milestones",
+      "items": [
+        { "year": "MSc", "title": "LMU / TUM", "text": "Joint formation in materials science." },
+        { "year": "PhD", "title": "ETH Zurich", "text": "Doctoral work in renewable energy." },
+        { "year": "Research", "title": "PSI / XFEL / IPP", "text": "Imaging, materials, and large-scale research infrastructure." },
+        { "year": "Industry", "title": "Toyota / Freudenberg / Infineon", "text": "Industrial collaboration and technology translation." },
+        { "year": "Policy", "title": "UNECE / UNFCCC / Think Tanks", "text": "A widening move from systems to global dialogue." }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Open layers",
+      "title": "Open the structure first, then the resource layers",
+      "summary": "This version establishes the method and interface first. Public and controlled resources can grow on top of it over time."
+    }
+  },
+  "tracks": {
+    "hero": {
+      "eyebrow": "Research Tracks",
+      "title": "Six lines that organize the lab's knowledge structure",
+      "summary": "These tracks connect projects, notes, resources, and collaborations into a structured working map."
+    },
+    "relatedLabel": "Working lens",
+    "map": {
+      "title": "Track relations",
+      "summary": "The tracks are not isolated categories; they intersect across materials, systems, policy, and digital infrastructure."
+    }
+  },
+  "experiments": {
+    "hero": {
+      "eyebrow": "Experiments",
+      "title": "Projects, prototypes, and working systems",
+      "summary": "A public layer for case studies, technical translation, and evolving methods of work."
+    }
+  },
+  "notes": {
+    "hero": {
+      "eyebrow": "Notes",
+      "title": "Observations, memos, and staged reflections",
+      "summary": "A writing layer that connects research detail, industrial judgment, and methodological thinking."
+    }
+  },
+  "library": {
+    "hero": {
+      "eyebrow": "Library",
+      "title": "Public now, layered later",
+      "summary": "The library stays simple in public view while leaving room for controlled resources, downloads, and Google Sheet-backed expansion."
+    }
+  },
+  "talks": {
+    "hero": {
+      "eyebrow": "Talks",
+      "title": "Sessions, moderation, and global dialogue",
+      "summary": "A page for invited talks, chaired sessions, forum participation, and future event archives."
+    }
+  },
+  "access": {
+    "hero": {
+      "eyebrow": "Access",
+      "title": "Controlled entry to private resources and dashboard views",
+      "summary": "This first version uses placeholder JSON and a preview sign-in flow, while keeping the future Google Sheet integration path explicit."
+    },
+    "info": {
+      "title": "What this layer is for",
+      "summary": "Use the access area for partner-facing resources, collaboration briefings, and dashboard surfaces.",
+      "items": [
+        "Private briefing downloads",
+        "Partner-specific dashboard views",
+        "Curated material packages",
+        "Future Google Sheet backed content sync"
+      ]
+    },
+    "note": {
+      "eyebrow": "Preview mode",
+      "text": "The current sign-in is only a front-end placeholder to demonstrate the flow."
+    },
+    "form": {
+      "username": "Username",
+      "password": "Password",
+      "submit": "Preview sign in",
+      "hint": "Any non-empty username works for this front-end preview.",
+      "success": "Preview session created. Redirecting to dashboard..."
+    }
+  },
+  "dashboard": {
+    "hero": {
+      "eyebrow": "Dashboard",
+      "title": "A restrained workspace for access-controlled content",
+      "summary": "This page previews how selected updates, downloads, and access scopes can be organized without exposing sensitive data."
+    },
+    "previewRole": "Preview access",
+    "actions": {
+      "signOut": "Sign out"
+    },
+    "sections": {
+      "updates": "Latest updates",
+      "files": "Files and resources",
+      "profile": "Profile summary",
+      "activity": "Activity and implementation notes"
+    }
+  },
+  "publications": {
+    "hero": {
+      "eyebrow": "Publications",
+      "title": "Publications",
+      "summary": "A structured page for public papers, policy texts, research notes, and downloadable outputs, with a future Google Sheet data path reserved."
+    },
+    "searchLabel": "Search",
+    "searchPlaceholder": "Search by keywords",
+    "sortLabel": "Sort by",
+    "sortDateDesc": "Publication date",
+    "sortDateAsc": "Oldest first",
+    "sortTitleAsc": "Title A-Z",
+    "resultsLabel": "result(s)",
+    "filterTitle": "Filter by",
+    "policyTitle": "Themes",
+    "typeTitle": "Content type",
+    "readMore": "Read more"
+  },
+  "news": {
+    "hero": {
+      "eyebrow": "News",
+      "title": "News",
+      "summary": "A categorized page for updates, observations, and staged commentary, with the same future Google Sheet data path reserved."
+    },
+    "allTab": "All",
+    "resultsLabel": "articles",
+    "readMore": "Read more",
+    "empty": "No news available in this category yet."
+  },
+  "search": {
+    "hero": {
+      "eyebrow": "Search",
+      "title": "Site Search",
+      "summary": "Search across projects, notes, publications, news, talks, and the core thematic pages."
+    },
+    "searchLabel": "Site search",
+    "searchPlaceholder": "Type keywords such as Hydrogen, PSI, policy, or AI",
+    "allTab": "All",
+    "resultsLabel": "results",
+    "empty": "No matching results yet.",
+    "types": {
+      "about": "About",
+      "team": "Team",
+      "history": "History",
+      "hedge": "Hedge",
+      "horizon": "Horizon",
+      "track": "Track",
+      "experiment": "Experiment",
+      "note": "Note",
+      "library": "Library",
+      "talk": "Talk",
+      "news": "News",
+      "publication": "Publication"
+    }
+  },
+  "footer": {
+    "cta": {
+      "eyebrow": "3H Lab",
+      "title": "Past foundation. Present strategy. Future horizon.",
+      "summary": "A single conceptual framework for scientific proof, strategic value, and global influence."
+    },
+    "meta": {
+      "description": "3H Lab connects scientific foundation, strategic value management, and global future systems thinking.",
+      "location": "PEK → ZRH → Global"
+    },
+    "contact": {
+      "title": "Get in touch",
+      "summary": "Use this area later for direct contact, selected social links, and access requests.",
+      "email": "Email placeholder",
+      "linkedin": "LinkedIn placeholder",
+      "access": "Private access request"
+    },
+    "bottom": "3H Lab first framework version. Public content is placeholder JSON and ready for future Google Sheet mapping."
+  }
+}

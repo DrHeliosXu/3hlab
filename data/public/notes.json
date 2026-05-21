@@ -1,0 +1,50 @@
+[
+  {
+    "id": "note-1",
+    "date": "2026-03-28",
+    "category": {
+      "en": "Energy Reflection",
+      "zh": "能源随笔"
+    },
+    "title": {
+      "en": "From fire to EVs: why every energy revolution is also an infrastructure revolution",
+      "zh": "从钻木取火到电动汽车：为什么每一次能源革命也都是基础设施革命"
+    },
+    "excerpt": {
+      "en": "A reflective note tracing how energy transitions are never only about fuels, but about standards, networks, equipment, and institutions.",
+      "zh": "一篇回到能源史视角的笔记：能源转型从来不只是燃料替代，而是标准、网络、设备与制度共同重组的过程。"
+    }
+  },
+  {
+    "id": "note-2",
+    "date": "2026-03-14",
+    "category": {
+      "en": "Policy Memo",
+      "zh": "政策备忘"
+    },
+    "title": {
+      "en": "Hydrogen, critical minerals, and the political economy of clean industrial scaling",
+      "zh": "氢能、关键矿物与清洁工业放大的政治经济学"
+    },
+    "excerpt": {
+      "en": "A note on why hydrogen strategy cannot be separated from materials security, industrial policy, and regional value-chain design.",
+      "zh": "一则围绕氢能战略的备忘：如果不把材料安全、产业政策与区域价值链设计放在一起，氢能部署就很难成立。"
+    }
+  },
+  {
+    "id": "note-3",
+    "date": "2026-02-20",
+    "category": {
+      "en": "Field Reflection",
+      "zh": "现场反思"
+    },
+    "title": {
+      "en": "What 48-hour research campaigns taught me about decision velocity",
+      "zh": "48 小时连续研究任务教会我的，不只是拼命，而是决策速度"
+    },
+    "excerpt": {
+      "en": "A field reflection on how pressure-tested experiments changed the way I sequence decisions, coordinate teams, and define what matters next.",
+      "zh": "一篇关于高压实验现场的反思：连续攻关真正训练出来的，不只是执行力，而是如何排序问题、协调团队与快速定义下一步。"
+    }
+  }
+]

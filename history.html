@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HISTORY | 3H Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/layout.css" />
+    <link rel="stylesheet" href="/assets/css/components.css" />
+    <link rel="stylesheet" href="/assets/css/pages.css" />
+  </head>
+  <body data-page="history">
+    <div class="site-shell">
+      <header data-site-header></header>
+      <main>
+        <section class="page-hero page-hero--about reveal">
+          <div class="page-hero--about__media" aria-hidden="true">
+            <div class="page-hero--about__orb"></div>
+            <div class="page-hero--about__grid"></div>
+          </div>
+          <div class="container">
+            <p class="eyebrow" data-i18n="history.hero.eyebrow"></p>
+            <div class="page-hero__split">
+              <h1 data-i18n="history.hero.title"></h1>
+              <p class="page-hero__lede" data-i18n="history.hero.summary"></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--compact container reveal">
+          <nav class="page-subnav" aria-label="History sections">
+            <a href="#history-founder" data-i18n="history.nav.founder"></a>
+            <a href="#history-tech" data-i18n="history.nav.tech"></a>
+            <a href="#history-library" data-i18n="history.nav.library"></a>
+            <a href="#history-honors" data-i18n="history.nav.honors"></a>
+          </nav>
+        </section>
+
+        <section class="section container reveal" id="history-founder">
+          <div class="history-founder">
+            <div class="history-founder__header">
+              <div class="section-heading section-heading--line-title">
+                <span class="section-heading__marker section-heading__marker--line"></span>
+                <h2 data-i18n="history.founder.title"></h2>
+              </div>
+              <p class="history-founder__summary" data-i18n="history.founder.summary"></p>
+            </div>
+            <div class="history-founder__chart-shell">
+              <div class="history-founder__chart" data-render="history-founder-gantt"></div>
+            </div>
+            <ul class="plain-list detail-list detail-list--founder" data-render="history-founder-highlights"></ul>
+          </div>
+        </section>
+
+        <section class="section container reveal" id="history-tech">
+          <div class="section-heading">
+            <span class="section-heading__marker section-heading__marker--alt"></span>
+            <h2 data-i18n="history.tech.title"></h2>
+          </div>
+          <div class="cta-band heritage-tech-band">
+            <div class="cta-band__visual heritage-tech-band__visual" aria-hidden="true"></div>
+            <div class="cta-band__content">
+              <p class="eyebrow" data-i18n="history.tech.eyebrow"></p>
+              <h2 data-i18n="history.tech.headline"></h2>
+              <p data-i18n="history.tech.summary"></p>
+              <div class="track-strip__meta" data-render="history-tech-tags"></div>
+            </div>
+          </div>
+          <div class="detail-grid" data-render="history-tech-highlights"></div>
+        </section>
+
+        <section class="section container reveal" id="history-library">
+          <div class="section-heading">
+            <span class="section-heading__marker"></span>
+            <h2 data-i18n="history.library.title"></h2>
+          </div>
+          <div class="metric-ribbon" data-render="history-library-stats"></div>
+          <div class="library-filterbar" data-render="history-library-filters"></div>
+          <div class="editorial-cards" data-render="history-library"></div>
+        </section>
+
+        <section class="section container reveal" id="history-honors">
+          <div class="section-heading">
+            <span class="section-heading__marker section-heading__marker--alt"></span>
+            <h2 data-i18n="history.honors.title"></h2>
+          </div>
+          <div class="metric-ribbon" data-render="history-honors"></div>
+        </section>
+      </main>
+      <footer data-site-footer></footer>
+    </div>
+    <script type="module" src="/assets/js/app.js"></script>
+  </body>
+</html>

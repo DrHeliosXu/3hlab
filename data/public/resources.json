@@ -1,0 +1,59 @@
+[
+  {
+    "id": "resource-1",
+    "title": {
+      "en": "Selected papers and research highlights",
+      "zh": "代表论文与研究亮点"
+    },
+    "description": {
+      "en": "A curated entry to imaging papers, hydrogen-system research, and selected scientific highlights from PSI, ETH Zurich, and partner platforms.",
+      "zh": "汇集成像论文、氢能系统研究与 PSI、ETH Zurich 及合作平台上的代表性科研亮点。"
+    },
+    "type": {
+      "en": "Public",
+      "zh": "公开"
+    },
+    "action": {
+      "en": "Open collection",
+      "zh": "打开集合"
+    }
+  },
+  {
+    "id": "resource-2",
+    "title": {
+      "en": "Biography, CV, and speaking profile",
+      "zh": "个人介绍、简历与演讲资料"
+    },
+    "description": {
+      "en": "A compact package for conference organizers, hosts, and media use, including biography, profile, and selected speaking topics.",
+      "zh": "面向会议组织者、主持方与媒体使用的资料包，包含个人介绍、履历摘要与代表演讲主题。"
+    },
+    "type": {
+      "en": "Public",
+      "zh": "公开"
+    },
+    "action": {
+      "en": "View details",
+      "zh": "查看详情"
+    }
+  },
+  {
+    "id": "resource-3",
+    "title": {
+      "en": "Partner briefings and collaboration materials",
+      "zh": "合作简报与定向资料"
+    },
+    "description": {
+      "en": "For partner-facing briefings on hydrogen strategy, imaging transfer, critical minerals, and AI-native knowledge systems.",
+      "zh": "用于合作方向氢能战略、成像转化、关键矿物与 AI 原生知识系统相关的定向简报与资料。"
+    },
+    "type": {
+      "en": "Restricted",
+      "zh": "受限"
+    },
+    "action": {
+      "en": "Request access",
+      "zh": "申请访问"
+    }
+  }
+]

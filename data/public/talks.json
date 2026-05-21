@@ -1,0 +1,50 @@
+[
+  {
+    "id": "talk-1",
+    "date": "MAY 2025",
+    "category": {
+      "en": "Invited Talk",
+      "zh": "邀请报告"
+    },
+    "title": {
+      "en": "Advanced imaging for electrochemical energy systems",
+      "zh": "电化学能源系统的先进成像与机理诊断"
+    },
+    "location": {
+      "en": "ECS Meeting, Atlanta",
+      "zh": "美国亚特兰大 ECS 会议"
+    }
+  },
+  {
+    "id": "talk-2",
+    "date": "JUN 2025",
+    "category": {
+      "en": "Symposium Talk",
+      "zh": "学术论坛"
+    },
+    "title": {
+      "en": "Frontiers of energy materials and operando diagnostics",
+      "zh": "能源材料前沿与 operando 诊断方法"
+    },
+    "location": {
+      "en": "ENTRA Spring Symposium, TUM Munich",
+      "zh": "TUM Munich ENTRA Spring Symposium"
+    }
+  },
+  {
+    "id": "talk-3",
+    "date": "NOV 2025",
+    "category": {
+      "en": "Chair Session",
+      "zh": "主持环节"
+    },
+    "title": {
+      "en": "Science, industry and policy in the clean energy transition",
+      "zh": "清洁能源转型中的科学、产业与政策"
+    },
+    "location": {
+      "en": "UNFCCC Climate Conference, Bonn",
+      "zh": "UNFCCC 波恩气候大会"
+    }
+  }
+]

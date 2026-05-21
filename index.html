@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3H Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/layout.css" />
+    <link rel="stylesheet" href="/assets/css/components.css" />
+    <link rel="stylesheet" href="/assets/css/pages.css" />
+  </head>
+  <body data-page="home">
+    <div class="site-shell">
+      <header data-site-header></header>
+      <main>
+        <section class="hero hero-home">
+          <div class="hero__inner container">
+            <div class="hero__content reveal">
+              <div class="hero-carousel" data-render="hero-carousel">
+                <div class="hero-carousel__viewport">
+                  <div class="hero-carousel__track" data-hero-track></div>
+                </div>
+                <div class="hero-carousel__controls">
+                  <div class="hero-carousel__dots" data-hero-dots></div>
+                  <div class="hero-carousel__nav">
+                    <button class="hero-carousel__button" type="button" data-hero-prev aria-label="Previous slide">←</button>
+                    <button class="hero-carousel__button" type="button" data-hero-next aria-label="Next slide">→</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--compact container reveal">
+          <div class="section-heading">
+            <span class="section-heading__marker"></span>
+            <h2 data-i18n="home.focus.title"></h2>
+          </div>
+          <div class="focus-grid">
+            <article class="focus-copy">
+              <p data-i18n="home.focus.summary"></p>
+            </article>
+            <div class="focus-pillars" data-render="focus-pillars"></div>
+          </div>
+        </section>
+
+        <section class="section container reveal" id="home-collaboration">
+          <div class="section-heading">
+            <span class="section-heading__marker"></span>
+            <h2 data-i18n="home.spotlight.title"></h2>
+          </div>
+          <div class="spotlight-stage" data-render="spotlight"></div>
+        </section>
+
+        <section class="section container reveal">
+          <div class="section-heading">
+            <span class="section-heading__marker section-heading__marker--alt"></span>
+            <h2 data-i18n="home.news.title"></h2>
+          </div>
+          <div class="home-news" data-render="latest-home-news"></div>
+        </section>
+
+        <section class="section container reveal">
+          <div class="section-heading">
+            <span class="section-heading__marker"></span>
+            <h2 data-i18n="home.collaboration.title"></h2>
+          </div>
+          <div class="collaboration-layout">
+            <div class="collaboration-matrix" data-render="collaboration"></div>
+            <div class="collaboration-globe">
+              <article class="collaboration-copy">
+                <p class="eyebrow" data-i18n="home.collaboration.eyebrow"></p>
+                <h3 data-i18n="home.collaboration.subtitle"></h3>
+                <p data-i18n="home.collaboration.summary"></p>
+              </article>
+              <div class="collaboration-city-list" data-cobe-city-list></div>
+              <div class="globe-stage" aria-hidden="true">
+                <div class="globe-stage__halo"></div>
+                <canvas class="globe-stage__canvas" data-cobe-globe width="1000" height="1000"></canvas>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section container reveal">
+          <div class="home-end-banner">
+            <div class="home-end-banner__media">
+                <img src="/assets/img/key_area/renewable.png" alt="3H Lab banner" decoding="async">
+            </div>
+            <div class="home-end-banner__content">
+              <p class="eyebrow" data-i18n="home.cta.eyebrow"></p>
+              <h2 data-i18n="home.cta.title"></h2>
+              <p data-i18n="home.cta.summary"></p>
+              <div class="hero__actions">
+                <a class="button button--light" href="/access.html" data-i18n="common.actions.requestAccess"></a>
+                <a class="button button--ghost-light" href="/about.html" data-i18n="common.actions.learnMore"></a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--deep container reveal">
+          <div class="section-heading">
+            <span class="section-heading__marker section-heading__marker--alt"></span>
+            <h2 data-i18n="home.pathway.title"></h2>
+          </div>
+          <div class="pathway-layout">
+            <article class="pathway-copy">
+              <p data-i18n="home.pathway.summary"></p>
+            </article>
+            <div class="pathway-route" data-render="pathway"></div>
+          </div>
+        </section>
+
+      </main>
+      <footer data-site-footer></footer>
+    </div>
+    <script type="module" src="/assets/js/app.js"></script>
+  </body>
+</html>

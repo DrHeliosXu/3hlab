@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HEDGE | 3H Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/layout.css" />
+    <link rel="stylesheet" href="/assets/css/components.css" />
+    <link rel="stylesheet" href="/assets/css/pages.css" />
+  </head>
+  <body data-page="hedge">
+    <div class="site-shell">
+      <header data-site-header></header>
+      <main>
+        <section class="page-hero page-hero--about page-hero--hedge reveal">
+          <div class="page-hero--about__media" aria-hidden="true">
+            <div class="page-hero--about__orb page-hero--hedge__orb"></div>
+            <div class="page-hero--about__grid"></div>
+            <div class="page-hero--hedge__beam"></div>
+          </div>
+          <div class="container">
+            <p class="eyebrow" data-i18n="hedge.hero.eyebrow"></p>
+            <div class="page-hero__split">
+              <h1 data-i18n="hedge.hero.title"></h1>
+              <p class="page-hero__lede" data-i18n="hedge.hero.summary"></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--compact container reveal">
+          <nav class="page-subnav" aria-label="Hedge sections">
+            <a href="#hedge-hydrogen" data-i18n="hedge.nav.hydrogen"></a>
+            <a href="#hedge-market" data-i18n="hedge.nav.market"></a>
+            <a href="#hedge-vc" data-i18n="hedge.nav.vc"></a>
+            <a href="#hedge-ai" data-i18n="hedge.nav.ai"></a>
+            <a href="#hedge-transfer" data-i18n="hedge.nav.transfer"></a>
+          </nav>
+        </section>
+
+        <section class="section container reveal">
+          <div class="track-essay" data-render="hedge-sections"></div>
+        </section>
+      </main>
+      <footer data-site-footer></footer>
+    </div>
+    <script type="module" src="/assets/js/app.js"></script>
+  </body>
+</html>

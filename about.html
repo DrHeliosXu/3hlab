@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | 3H Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/layout.css" />
+    <link rel="stylesheet" href="/assets/css/components.css" />
+    <link rel="stylesheet" href="/assets/css/pages.css" />
+  </head>
+  <body data-page="about">
+    <div class="site-shell">
+      <header data-site-header></header>
+      <main>
+        <section class="page-hero page-hero--editorial page-hero--about reveal">
+          <div class="page-hero--about__media" aria-hidden="true">
+            <div class="page-hero--about__orb"></div>
+            <div class="page-hero--about__grid"></div>
+          </div>
+          <div class="container">
+            <p class="eyebrow" data-i18n="about.hero.eyebrow"></p>
+            <div class="page-hero__split">
+              <h1 data-i18n="about.hero.title"></h1>
+              <p class="page-hero__lede" data-i18n="about.hero.summary"></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section container reveal">
+          <div class="portrait-layout">
+            <div class="portrait-card" aria-hidden="true">
+              <div class="portrait-card__texture"></div>
+            </div>
+            <article class="portrait-copy">
+              <h2 data-i18n="about.intro.title"></h2>
+              <p data-i18n="about.intro.body"></p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section container reveal">
+          <div class="section-heading">
+            <span class="section-heading__marker"></span>
+            <h2 data-i18n="about.chapters.title"></h2>
+          </div>
+          <div class="chapter-grid" data-render="about-chapters"></div>
+        </section>
+
+        <section class="section container reveal">
+          <div class="section-heading">
+            <span class="section-heading__marker section-heading__marker--alt"></span>
+            <h2 data-i18n="about.metrics.title"></h2>
+          </div>
+          <div class="metric-ribbon" data-render="about-metrics"></div>
+        </section>
+
+        <section class="section container reveal">
+          <div class="section-heading">
+            <span class="section-heading__marker"></span>
+            <h2 data-i18n="about.timeline.title"></h2>
+          </div>
+          <div class="timeline-list" data-render="timeline"></div>
+        </section>
+
+        <section class="section section--compact container reveal">
+          <div class="cta-band cta-band--light">
+            <div class="cta-band__content">
+              <p class="eyebrow" data-i18n="about.cta.eyebrow"></p>
+              <h2 data-i18n="about.cta.title"></h2>
+              <p data-i18n="about.cta.summary"></p>
+              <div class="hero__actions">
+                <a class="button button--primary" href="/library.html" data-i18n="common.actions.openLibrary"></a>
+                <a class="button button--ghost" href="/access.html" data-i18n="common.actions.requestAccess"></a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer data-site-footer></footer>
+    </div>
+    <script type="module" src="/assets/js/app.js"></script>
+  </body>
+</html>

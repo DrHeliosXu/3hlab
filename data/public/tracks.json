@@ -1,0 +1,170 @@
+[
+  {
+    "id": "clean-energy-systems",
+    "order": 1,
+    "title": {
+      "en": "Clean Energy Systems",
+      "zh": "清洁能源系统",
+      "fr": "Systemes d'energie propre",
+      "de": "Saubere Energiesysteme"
+    },
+    "subtitle": {
+      "en": "From materials and imaging to system efficiency and transition pathways.",
+      "zh": "从材料、成像到系统效率与转型路径。",
+      "fr": "Des materiaux et de l'imagerie vers l'efficacite systemique.",
+      "de": "Von Materialien und Bildgebung zu Effizienz und Transformationspfaden."
+    },
+    "summary": {
+      "en": "Fuel cells, hydrogen systems, diagnostics, and clean transition infrastructure.",
+      "zh": "聚焦燃料电池、氢能系统、诊断成像与清洁转型基础设施。",
+      "fr": "Piles a combustible, hydrogene, diagnostic et infrastructures de transition.",
+      "de": "Brennstoffzellen, Wasserstoffsysteme, Diagnostik und Infrastruktur."
+    },
+    "keywords": {
+      "en": ["Hydrogen", "Fuel Cells", "Imaging"],
+      "zh": ["氢能", "燃料电池", "成像"],
+      "fr": ["Hydrogene", "Piles", "Imagerie"],
+      "de": ["Wasserstoff", "Brennstoffzellen", "Bildgebung"]
+    }
+  },
+  {
+    "id": "materials-to-industry",
+    "order": 2,
+    "title": {
+      "en": "Materials to Industry",
+      "zh": "材料到产业",
+      "fr": "Des materiaux a l'industrie",
+      "de": "Materialien in die Industrie"
+    },
+    "subtitle": {
+      "en": "Bridging research insight with manufacturable solutions and patents.",
+      "zh": "连接研究洞察、可制造方案与专利转化。",
+      "fr": "Relier la recherche aux solutions industrielles et aux brevets.",
+      "de": "Forschung mit industriellen Losungen und Patenten verbinden."
+    },
+    "summary": {
+      "en": "A track for materials innovation, technical translation, and industrial deployment.",
+      "zh": "面向材料创新、技术转化与工业部署的主线。",
+      "fr": "Une piste pour l'innovation materielle et le deploiement industriel.",
+      "de": "Eine Linie fur Materialinnovation und industrielle Umsetzung."
+    },
+    "keywords": {
+      "en": ["Patents", "Scale-up", "Manufacturing"],
+      "zh": ["专利", "放大", "制造"],
+      "fr": ["Brevets", "Industrialisation", "Fabrication"],
+      "de": ["Patente", "Skalierung", "Fertigung"]
+    }
+  },
+  {
+    "id": "science-industry-policy",
+    "order": 3,
+    "title": {
+      "en": "Science-Industry-Policy",
+      "zh": "科学-产业-政策",
+      "fr": "Science-industrie-politique",
+      "de": "Wissenschaft-Industrie-Politik"
+    },
+    "subtitle": {
+      "en": "A framework for connecting technical evidence with institutional action.",
+      "zh": "将技术证据与制度行动连接起来的方法框架。",
+      "fr": "Relier la preuve technique a l'action institutionnelle.",
+      "de": "Technische Evidenz mit institutionellem Handeln verbinden."
+    },
+    "summary": {
+      "en": "Policy research, transition governance, and cross-sector coordination.",
+      "zh": "涵盖政策研究、转型治理与跨部门协同。",
+      "fr": "Recherche politique, gouvernance de transition et coordination.",
+      "de": "Politikforschung, Transformationsgovernance und Koordination."
+    },
+    "keywords": {
+      "en": ["Governance", "Standards", "Transition"],
+      "zh": ["治理", "标准", "转型"],
+      "fr": ["Gouvernance", "Normes", "Transition"],
+      "de": ["Governance", "Standards", "Transformation"]
+    }
+  },
+  {
+    "id": "digital-sustainability",
+    "order": 4,
+    "title": {
+      "en": "Digital Sustainability",
+      "zh": "数字可持续性",
+      "fr": "Durabilite numerique",
+      "de": "Digitale Nachhaltigkeit"
+    },
+    "subtitle": {
+      "en": "Using digital systems to improve resilience, equity, and environmental impact.",
+      "zh": "利用数字系统提升韧性、公平性与环境效益。",
+      "fr": "Utiliser le numerique pour la resilience et l'impact environnemental.",
+      "de": "Digitale Systeme fur Resilienz, Fairness und Umweltwirkung."
+    },
+    "summary": {
+      "en": "A bridge between clean technology, data systems, and sustainable operations.",
+      "zh": "连接清洁技术、数据系统与可持续运营。",
+      "fr": "Un lien entre technologie propre, donnees et operations durables.",
+      "de": "Eine Bruecke zwischen Clean Tech, Daten und nachhaltigem Betrieb."
+    },
+    "keywords": {
+      "en": ["Data", "Resilience", "Sustainability"],
+      "zh": ["数据", "韧性", "可持续"],
+      "fr": ["Donnees", "Resilience", "Durabilite"],
+      "de": ["Daten", "Resilienz", "Nachhaltigkeit"]
+    }
+  },
+  {
+    "id": "ai-for-energy-knowledge",
+    "order": 5,
+    "title": {
+      "en": "AI for Energy Knowledge",
+      "zh": "AI 能源知识系统",
+      "fr": "IA pour la connaissance energetique",
+      "de": "KI fur Energiewissen"
+    },
+    "subtitle": {
+      "en": "Knowledge graphs, retrieval systems, and AI-native infrastructure for energy insight.",
+      "zh": "面向能源洞察的知识图谱、检索系统与 AI 原生基础设施。",
+      "fr": "Graphes de connaissance et infrastructures IA pour l'energie.",
+      "de": "Wissensgraphen und KI-Infrastruktur fur Energieeinsichten."
+    },
+    "summary": {
+      "en": "Transforming cross-domain expertise into usable digital systems.",
+      "zh": "把跨领域知识转化为可用的数字系统。",
+      "fr": "Transformer l'expertise en systemes numeriques exploitables.",
+      "de": "Domänenwissen in nutzbare digitale Systeme uberfuhren."
+    },
+    "keywords": {
+      "en": ["Knowledge Graphs", "AI", "Retrieval"],
+      "zh": ["知识图谱", "AI", "检索"],
+      "fr": ["Graphes", "IA", "Recherche"],
+      "de": ["Wissensgraphen", "KI", "Retrieval"]
+    }
+  },
+  {
+    "id": "global-transition-dialogues",
+    "order": 6,
+    "title": {
+      "en": "Global Transition Dialogues",
+      "zh": "全球转型对话",
+      "fr": "Dialogues de transition mondiale",
+      "de": "Globale Transformationsdialoge"
+    },
+    "subtitle": {
+      "en": "International forums, convening, and next-generation education around transition.",
+      "zh": "围绕转型议题的国际论坛、组织协作与下一代教育。",
+      "fr": "Forums internationaux et education autour de la transition.",
+      "de": "Internationale Foren und Bildung rund um den Wandel."
+    },
+    "summary": {
+      "en": "Connecting conferences, policy sessions, and global cooperation platforms.",
+      "zh": "连接会议、政策场景与全球合作平台。",
+      "fr": "Relier conferences, politiques et cooperation mondiale.",
+      "de": "Konferenzen, Politikformate und globale Kooperation verbinden."
+    },
+    "keywords": {
+      "en": ["Forums", "Policy", "Education"],
+      "zh": ["论坛", "政策", "教育"],
+      "fr": ["Forums", "Politique", "Education"],
+      "de": ["Foren", "Politik", "Bildung"]
+    }
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "pub-1",
+    "type": "publication",
+    "title": {
+      "en": "Operando X-ray CT for ultra-fast imaging of fuel-cell water transport",
+      "zh": "原位 X-ray CT 用于燃料电池水传输的超高速成像"
+    },
+    "excerpt": {
+      "en": "A representative imaging paper built around 0.1 s temporal resolution and 0.4 μm spatial resolution, showing how real-time water transport can be captured inside working electrochemical devices.",
+      "zh": "围绕 0.1 秒时间分辨率与 0.4 微米空间分辨率展开的代表性论文，展示工作中的电化学器件内部水传输如何被实时观测。"
+    },
+    "tag": {
+      "en": "PSI Highlight",
+      "zh": "PSI 亮点"
+    }
+  },
+  {
+    "id": "pub-2",
+    "type": "publication",
+    "title": {
+      "en": "High-resolution diagnostics for hydrogen electrochemical systems",
+      "zh": "面向氢能电化学系统的高分辨诊断方法"
+    },
+    "excerpt": {
+      "en": "A research strand combining advanced diagnostics, porous-transport analysis, and imaging workflow design for PEM fuel cells and related systems.",
+      "zh": "一条结合先进诊断、孔隙传输分析与成像流程设计的研究主线，服务于 PEM 燃料电池及相关氢能系统。"
+    },
+    "tag": {
+      "en": "500+ citations",
+      "zh": "500+ 引用"
+    }
+  },
+  {
+    "id": "pub-3",
+    "type": "publication",
+    "title": {
+      "en": "48-hour continuous campaigns as a research operating method",
+      "zh": "48 小时连续攻关作为一种科研运行方法"
+    },
+    "excerpt": {
+      "en": "A methodological entry on how high-intensity beamtime and experiment campaigns shaped decision velocity, collaboration rhythm, and scientific output.",
+      "zh": "一条方法论线索：高强度束线实验与连续攻关如何反过来塑造决策速度、协作节奏与科研产出。"
+    },
+    "tag": {
+      "en": "Methodology",
+      "zh": "方法论"
+    }
+  },
+  {
+    "id": "patent-1",
+    "type": "patent",
+    "title": {
+      "en": "Fuel-cell imaging and diagnostics transfer patent family",
+      "zh": "燃料电池成像与诊断转化专利组"
+    },
+    "excerpt": {
+      "en": "Representative intellectual-property work linking imaging, diagnostics, and industrial application in fuel-cell and hydrogen-related systems.",
+      "zh": "一组代表性的知识产权成果，连接成像、诊断与燃料电池/氢能系统中的工程化应用。"
+    },
+    "tag": {
+      "en": "Patent",
+      "zh": "专利"
+    }
+  },
+  {
+    "id": "patent-2",
+    "type": "patent",
+    "title": {
+      "en": "Materials-to-industry engineering and process patent family",
+      "zh": "材料到产业工程化与工艺专利组"
+    },
+    "excerpt": {
+      "en": "Patent work oriented toward scalable engineering, manufacturable process design, and industrial translation of advanced materials know-how.",
+      "zh": "面向可放大工程、可制造工艺设计和先进材料知识产业化转译的一组专利成果。"
+    },
+    "tag": {
+      "en": "Scale-up",
+      "zh": "工程放大"
+    }
+  }
+]

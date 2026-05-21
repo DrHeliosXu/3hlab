@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Access | 3H Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/layout.css" />
+    <link rel="stylesheet" href="/assets/css/components.css" />
+    <link rel="stylesheet" href="/assets/css/pages.css" />
+  </head>
+  <body data-page="access">
+    <div class="site-shell">
+      <header data-site-header></header>
+      <main>
+        <section class="page-hero container reveal">
+          <p class="eyebrow" data-i18n="access.hero.eyebrow"></p>
+          <div class="page-hero__split">
+            <h1 data-i18n="access.hero.title"></h1>
+            <p class="page-hero__lede" data-i18n="access.hero.summary"></p>
+          </div>
+        </section>
+
+        <section class="section container reveal">
+          <div class="access-layout">
+            <article class="access-copy">
+              <div class="section-heading">
+                <span class="section-heading__marker"></span>
+                <h2 data-i18n="access.info.title"></h2>
+              </div>
+              <p data-i18n="access.info.summary"></p>
+              <ul class="plain-list" data-render="access-points"></ul>
+              <div class="access-note">
+                <p class="eyebrow" data-i18n="access.note.eyebrow"></p>
+                <p data-i18n="access.note.text"></p>
+              </div>
+            </article>
+            <div class="access-panel">
+              <form class="signin-form" data-access-form>
+                <label>
+                  <span data-i18n="access.form.username"></span>
+                  <input type="text" name="username" autocomplete="username" />
+                </label>
+                <label>
+                  <span data-i18n="access.form.password"></span>
+                  <input type="password" name="password" autocomplete="current-password" />
+                </label>
+                <button type="submit" class="button button--light" data-i18n="access.form.submit"></button>
+                <p class="form-hint" data-i18n="access.form.hint"></p>
+                <p class="form-status" data-access-status></p>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer data-site-footer></footer>
+    </div>
+    <script type="module" src="/assets/js/app.js"></script>
+  </body>
+</html>

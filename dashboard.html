@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | 3H Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/layout.css" />
+    <link rel="stylesheet" href="/assets/css/components.css" />
+    <link rel="stylesheet" href="/assets/css/pages.css" />
+  </head>
+  <body data-page="dashboard">
+    <div class="site-shell site-shell--dashboard">
+      <header data-site-header></header>
+      <main>
+        <section class="dashboard-top container reveal">
+          <div class="dashboard-top__intro">
+            <p class="eyebrow" data-i18n="dashboard.hero.eyebrow"></p>
+            <h1 data-i18n="dashboard.hero.title"></h1>
+            <p data-i18n="dashboard.hero.summary"></p>
+          </div>
+          <div class="dashboard-top__actions">
+            <span class="status-chip" data-dashboard-role></span>
+            <button class="button button--ghost" type="button" data-signout data-i18n="dashboard.actions.signOut"></button>
+          </div>
+        </section>
+
+        <section class="section section--compact container reveal">
+          <div class="dashboard-kpis" data-render="dashboard-kpis"></div>
+        </section>
+
+        <section class="section container reveal">
+          <div class="dashboard-grid">
+            <div class="dashboard-main">
+              <section class="dashboard-panel">
+                <div class="panel-heading">
+                  <h2 data-i18n="dashboard.sections.updates"></h2>
+                </div>
+                <div class="editorial-list editorial-list--wide" data-render="dashboard-updates"></div>
+              </section>
+              <section class="dashboard-panel">
+                <div class="panel-heading">
+                  <h2 data-i18n="dashboard.sections.files"></h2>
+                </div>
+                <div class="resource-table" data-render="dashboard-files"></div>
+              </section>
+            </div>
+            <aside class="dashboard-side">
+              <section class="dashboard-panel">
+                <div class="panel-heading">
+                  <h2 data-i18n="dashboard.sections.profile"></h2>
+                </div>
+                <div class="profile-summary" data-render="dashboard-profile"></div>
+              </section>
+              <section class="dashboard-panel">
+                <div class="panel-heading">
+                  <h2 data-i18n="dashboard.sections.activity"></h2>
+                </div>
+                <div class="activity-log" data-render="dashboard-activity"></div>
+              </section>
+            </aside>
+          </div>
+        </section>
+      </main>
+      <footer data-site-footer></footer>
+    </div>
+    <script type="module" src="/assets/js/app.js"></script>
+  </body>
+</html>
